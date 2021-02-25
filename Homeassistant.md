@@ -1,8 +1,18 @@
 - [Overview](#overview)
 - [Preconditions](#preconditions)
 - [Home Assistant's Device Discovery](#home-assistants-device-discovery)
-- [Cards](#cards)
 - [Helpers](#helpers)
+  - [input_number](#input_number)
+    - [picframe.time_delay](#picframetime_delay)
+    - [picframe.brightness](#picframebrightness)
+  - [input_text](#input_text)
+    - [picframe_date_from](#picframe_date_from)
+    - [picframe_date_to](#picframe_date_to)
+    - [picframe_location_filter](#picframe_location_filter)
+    - [picframe_tags_filter](#picframe_tags_filter)
+  - [input_select](#input_select)
+    - [picframe_directory](#picframe_directory)
+- [Cards](#cards)
 - [Automations](#automations)
 - [Template Sensor](#template-sensor)
 
@@ -25,9 +35,69 @@ Here we will only provide the required files for the integration.
 
 ## Home Assistant's Device Discovery
 
-## Cards
+If the [preconditions](#preconditions) are met. picture_frame will send on network connect auto discovery messages to Home Assistant.
+
+So after a while you schould find picture_frame in Home Assistants 'settings -> Integration -> MQTT -> devices'. Listed with its configured device_id which is by default 'picframe'.
+
+In the device overview you should see all discoverd switches ans sensors.
+
+[[/images/homeassistant/hass_mqtt_device.png | Overview Home Assistant picframe device]]
+
+If anything goes wrong, or you delete an entity from picture_frame by mistake. Don't worry. You can delete the whole device and after a new connection of picture_frame it will appear again.
 
 ## Helpers
+
+Switches and sensors could be used directly in Home Assistant cards. For input elements like text fields or the brightness slider you have to create the elements first.
+
+Unfortunatele Home Assistant doesn't provide an YAML import for helpers. You have to crete them over the GUI manually.
+### input_number
+
+#### picframe.time_delay
+
+[[/images/homeassistant/hass_picframe_time_delay.png | Helper time delay]]
+
+#### picframe.brightness
+
+[[/images/homeassistant/hass_picframe_brightness.png | Helper brightness]]
+
+### input_text
+
+input_text support regular expressions. They are used to enter a valid date format, which can be processd.
+
+Country | Format | Regex
+--- | --- | ---
+Germany | dd.mm.yy | `^(0[1-9]\|[12][0-9]\|3[01])\.(0[1-9]\|1[012])\.\d{4}$`
+
+If you define other date formats please shahre them with us, so we can extend the list. To test the regex I find this site very helpful [regex101.com](https://regex101.com/r/acvpss/1)
+
+For date input you can also use the date picker helper. But this limits you to the standard unix time. So you can't pick a day before 1970.
+
+#### picframe_date_from
+
+[[/images/homeassistant/hass_picframe_date_from.png | Helper date from]]
+
+#### picframe_date_to
+
+[[/images/homeassistant/hass_picframe_date_to.png | Helper date to]]
+
+#### picframe_location_filter
+
+[[/images/homeassistant/hass_picframe_location_filter.png | Helper location filter]]
+
+#### picframe_tags_filter
+
+[[/images/homeassistant/hass_picframe_tags_filter.png | Helper tags filter]]
+
+### input_select
+
+#### picframe_directory
+
+[[/images/homeassistant/hass_picframe_directory.png | Helper directory]]
+## Cards
+
+
+
+
 
 ## Automations
 
