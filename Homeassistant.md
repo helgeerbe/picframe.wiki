@@ -17,7 +17,7 @@
   - [Filter Card](#filter-card)
   - [Text Overlay Card](#text-overlay-card)
   - [Settings Card](#settings-card)
-- [Automations](#automations)
+- [Automation.yaml](#automationyaml)
 - [Configuration.yaml](#configurationyaml)
 
 ## Overview
@@ -31,7 +31,7 @@ Here we will only provide the required files for the integration.
 ## Preconditions
 
 - Home Assistant has to be up and running
-  -Home Assistant device discovery has to be enabled (which by default is)
+- Home Assistant device discovery has to be enabled (which by default is)
 - Home Assistant's mqtt interface has to be enabled and connected to your mqtt broker
 - picture_frame's mqtt interface has to be enabled and is connected to your mqtt broker
 - If you enabled SSL to connect to your Home Assistant instance, you have to enable SSL also in picture_frame's web server (if SSL is enabled, Home Assistant will always use SSL no matter if you call http or https to retrieve the images)
@@ -109,12 +109,12 @@ Search for
 
 ```YAML
 ...
-      ![Image](https://myhost:9000/{{
+      ![Image](http://myhost:9000/{{
       states('sensor.picframe_image') | urlencode }})
 ...
 ```
 
-and replace `myhost:9000` with the correct 'hostname' and 'port number'.
+and replace `myhost:9000` with the correct 'hostname' and 'port number'. If you enabled SSL in picture_frame's webserver change `http`to `https`.
 
 ### Filter Card
 
@@ -139,7 +139,7 @@ Download [hass_card_overlay.yaml](files/homeassistant/hass_card_overlay.yaml "Ho
 
 Download [hass_card_settings.yaml](files/homeassistant/hass_card_settings.yaml "Home Assistant settings card yaml")
 
-## Automations
+## Automation.yaml
 
 Download [hass_automation.yaml](files/homeassistant/hass_automation.yaml "Home Assistant automation yaml")
 
@@ -153,7 +153,7 @@ Search for
 
 and change it to the date format you are expecting in [date_from](#picframe_date_from) / [date_to](#picframe_date_to) helpers. The time format could be found here: [docs.python.org datetime](https://docs.python.org/3.8/library/datetime.html#strftime-and-strptime-behavior)
 
-Append the file to you `automation.yaml`
+Append the file to your `automation.yaml`
 ## Configuration.yaml
 
 Download [hass_configuration.yaml](files/homeassistant/hass_configuration.yaml "Home Assistant configuration yaml")
@@ -171,4 +171,4 @@ sensor:
 
 The time format could be found here: [docs.python.org datetime](https://docs.python.org/3.8/library/datetime.html#strftime-and-strptime-behavior)
 
-Copy the sniplet to the appropriate section in you `configuration.yaml`
+Copy the sniplet to the appropriate section in your `configuration.yaml`
