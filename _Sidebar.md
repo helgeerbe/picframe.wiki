@@ -5,6 +5,6 @@
 * [Running As Service](https://github.com/helgeerbe/picture_frame/wiki/Running%20As%20Service)
 * [Control Interfaces](https://github.com/helgeerbe/picture_frame/wiki/Control%20Interfaces)
 * [Effects & Styles](https://github.com/helgeerbe/picture_frame/wiki/Effects%20%26%20Styles)
-* [Homeassistant Integration](https://github.com/helgeerbe/picture_frame/wiki/Homeassistant%20Integration)
+* [Homeassistant Integration](https://github.com/helgeerbe/picture_frame/wiki/Homeassistant)
 * [FAQ : User](https://github.com/helgeerbe/picture_frame/wiki/FAQ%20:%20User)
 * [FAQ : Developer](https://github.com/helgeerbe/picture_frame/wiki/FAQ%20:%20Developer)
