@@ -1,6 +1,16 @@
 ## Overview
 
-[[/images/homeassistant/hass_overview.png | Overview homeassistant integration of picture_frame]]
+[[/images/homeassistant/hass_overview.png | Overview Home Assistant integration of picture_frame]]
+* Full integration into Home Assistant *
+  
+## Preconditions
+
+* Home Assistant has to be up and running
+* Home Assistant device discovery has to be enabled (which by default is)
+* Home Assistant's mqtt interface has to be enabled and connected to your mqtt broker
+- picture_frame's mqtt interface has to be enabled and is connected to your mqtt broker
+* If you enabled SSL to connect to your Home Assistant instance, you have to enable SSL also in picture_frame's web server (if SSL is enabled, Home Assistant will always use SSL no matter if you call http or https to retrieve the images)
+* Home Assistant identifys picture_frame through its configured 'device_id'. Default is 'picframe'. This id has to be unique. So for a second picture_frame you have to change it. And accordingly all references to it in the following example scripts.
 
 ## Home Assistant's Device Decovery
 
