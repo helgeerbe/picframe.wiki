@@ -1,5 +1,3 @@
-# Getting Started
-
 1. [Sources or PIP Install](#Sources-or-PIP-Install)  
 2. [PIP Install the Easy Way](#PIP-Install-the-Easy-Way)  
 3. [Sources for Developers](#Sources-for-Developers)  

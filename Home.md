@@ -1,5 +1,11 @@
 # picture_frame powered by pi3d
 
+---
+**NOTE**
+
+All documentation on this wiki is refering to the upcomming release of `picture_frame`. Which will currently developed in the `dev` branch. 
+---
+
 1. [What Is picture_frame?](#what-is-picture_frame)  
 2. [History of picture_frame](#history-of-picture_frame)  
 3. [Highlights of picture_frame](#highlights-of-picture_frame)  
