@@ -1,7 +1,11 @@
-1. [Sources or PIP Install](#Sources-or-PIP-Install)  
-2. [PIP Install the Easy Way](#PIP-Install-the-Easy-Way)  
-3. [Sources for Developers](#Sources-for-Developers)  
-
+- [Sources or PIP Install?](#sources-or-pip-install)
+  - [PIP Install the Easy Way](#pip-install-the-easy-way)
+    - [When](#when)
+    - [How](#how)
+  - [Sources for Developers](#sources-for-developers)
+    - [When](#when-1)
+    - [How](#how-1)
+  
 ## Sources or PIP Install?
 
 ### PIP Install the Easy Way

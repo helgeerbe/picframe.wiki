@@ -1,25 +1,28 @@
 # picture_frame powered by pi3d
 
 ---
+
 **NOTE**
 
-All documentation on this wiki is refering to the upcomming release of `picture_frame`. Which will currently developed in the `dev` branch. 
+All documentation on this wiki is refering to the upcomming release of `picture_frame`. Which will currently developed in the `dev` branch.
+
 ---
 
-1. [What Is picture_frame?](#what-is-picture_frame)  
-2. [History of picture_frame](#history-of-picture_frame)  
-3. [Highlights of picture_frame](#highlights-of-picture_frame)  
-4. [Documentation](#documentation)  
-5. [Acknowledgement](#acknowledgement)  
+- [picture_frame powered by pi3d](#picture_frame-powered-by-pi3d)
+  - [What Is picture_frame?](#what-is-picture_frame)
+    - [History of picture_frame](#history-of-picture_frame)
+    - [Highlights of picture_frame](#highlights-of-picture_frame)
+  - [Documentation](#documentation)
+  - [Acknowledgement](#acknowledgement)
 
 ## What Is picture_frame?
 
 This is a viewer for a raspberry powered picture frame. For remote control it provides an automatic integration into [Home Assistant](https://www.home-assistant.io/) via MQTT discovery.
 
-* [https://github.com/helgeerbe/picture_frame](https://github.com/helgeerbe/picture_frame)
-* Paddy Gaunt, Jeff Godfrey, Helge Erbe
-* Licence: MIT
-* Tested on rasberry 3B+/4, Ubuntu 20.10 and Python 3.7
+- [https://github.com/helgeerbe/picture_frame](https://github.com/helgeerbe/picture_frame)
+- Paddy Gaunt, Jeff Godfrey, Helge Erbe
+- Licence: MIT
+- Tested on rasberry 3B+/4, Ubuntu 20.10 and Python 3.7
 
 ### History of picture_frame
 
@@ -27,22 +30,22 @@ When I started 2019 my DIY project building a raspberry powered digital picture 
 
 ### Highlights of picture_frame
 
-* Viewer
-  * blend effects
-  * auto mat generation
-  * overlays (title, location, date, ...)
-* Filter by
-  * IPTC tags
-  * location
-  * directories
-  * date
-* Remote Control
-  * control interface for mqtt, http(s)
-  * tun on/of display
-  * next/prev/pause image
-  * shuffle play
-  * toggle overlays
-  * retrieve image meta info (exif, IPTC)
+- Viewer
+  - blend effects
+  - auto mat generation
+  - overlays (title, location, date, ...)
+- Filter by
+  - IPTC tags
+  - location
+  - directories
+  - date
+- Remote Control
+  - control interface for mqtt, http(s)
+  - tun on/of display
+  - next/prev/pause image
+  - shuffle play
+  - toggle overlays
+  - retrieve image meta info (exif, IPTC)
 
 ## Documentation
 

@@ -49,7 +49,8 @@ If anything goes wrong, or you delete an entity from picture_frame by mistake. D
 
 Switches and sensors could be used directly in Home Assistant cards. For input elements like text fields or the brightness slider you have to create the elements first.
 
-Unfortunatele Home Assistant doesn't provide an YAML import for helpers. You have to crete them over the GUI manually.
+Unfortunatele Home Assistant doesn't provide a YAML import for helpers. You have to crete them over the GUI manually.
+
 ### input_number
 
 #### picframe.time_delay
