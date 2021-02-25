@@ -13,6 +13,7 @@
   - [input_select](#input_select)
     - [picframe_directory](#picframe_directory)
 - [Cards](#cards)
+  - [Image Card](#image-card)
 - [Automations](#automations)
 - [Template Sensor](#template-sensor)
 
@@ -96,9 +97,21 @@ For date input you can also use the date picker helper. But this limits you to t
 [[/images/homeassistant/hass_picframe_directory.png | Helper directory]]
 ## Cards
 
+If you create a new card in Home Assistant you can switch from visual editing to yaml editor. Download the corresponding yaml-files and paste them in to the editor.
+### Image Card
 
+Download [hass_card_image.yaml](files/homeassistant/hass_card_image.yaml "Home Assistant image card yaml")
 
+Search for
 
+```yaml
+...
+      ![Image](https://myhost:9000/{{
+      states('sensor.picframe_image') | urlencode }})
+...
+
+```
+and replace `myhost:9000` with the correct 'hostname' and 'port number'.
 
 ## Automations
 

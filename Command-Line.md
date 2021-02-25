@@ -1,5 +1,5 @@
-1. [Command Line Options](#Command-Line-Options)
-2. [Data Files](#Data-Files)
+- [Command Line Options](#command-line-options)
+- [Data Files](#data-files)
 
 ## Command Line Options
 While the configuration of picture_frame is done in a separate config file ('configuration.yaml'), there are still some command line options you might need to get started.  
@@ -41,7 +41,9 @@ Folder | Content | Description
 `data` | data files like fonts, shaders, mats, 'no image' image | If you are adventurous, you can modify these files. But be warned, `picture_frame` may no longer work properly.
 
 ---
+
 **NOTE**
 
 If you are running `picture_frame` from source you don't have to run the `-i` option necessarily. But ensure, that your `configuration.yaml` entries point to the corresponded folders in your source code structure.
+
 ---
