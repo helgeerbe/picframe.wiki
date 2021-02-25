@@ -14,8 +14,11 @@
     - [picframe_directory](#picframe_directory)
 - [Cards](#cards)
   - [Image Card](#image-card)
+  - [Filter Card](#filter-card)
+  - [Text Overlay Card](#text-overlay-card)
+  - [Settings Card](#settings-card)
 - [Automations](#automations)
-- [Template Sensor](#template-sensor)
+- [Configuration.yaml](#configurationyaml)
 
 ## Overview
 
@@ -104,15 +107,68 @@ Download [hass_card_image.yaml](files/homeassistant/hass_card_image.yaml "Home A
 
 Search for
 
-```yaml
+```YAML
 ...
       ![Image](https://myhost:9000/{{
       states('sensor.picframe_image') | urlencode }})
 ...
-
 ```
+
 and replace `myhost:9000` with the correct 'hostname' and 'port number'.
+
+### Filter Card
+
+Download [hass_card_filter.yaml](files/homeassistant/hass_card_filter.yaml "Home Assistant filter card yaml")
+
+Adjust date format, if needed. It has to correspondend to the regular expression in you [date_from](#picframe_date_from) / [date_to](#picframe_date_to) helper.
+
+```YAML
+...
+  - entity: input_text.picframe_date_from
+    name: Bilder ab (TT.MM.JJJJ)
+  - entity: input_text.picframe_date_to
+    name: Bilder bis (TT.MM.JJJJ)
+...
+```
+
+### Text Overlay Card
+
+Download [hass_card_overlay.yaml](files/homeassistant/hass_card_overlay.yaml "Home Assistant overlay card yaml")
+
+### Settings Card
+
+Download [hass_card_settings.yaml](files/homeassistant/hass_card_settings.yaml "Home Assistant settings card yaml")
 
 ## Automations
 
-## Template Sensor
+Download [hass_automation.yaml](files/homeassistant/hass_automation.yaml "Home Assistant automation yaml")
+
+Search for
+
+```YAML
+...
+      "%d.%m.%Y"
+...
+```
+
+and change it to the date format you are expecting in [date_from](#picframe_date_from) / [date_to](#picframe_date_to) helpers. The time format could be found here: [docs.python.org datetime](https://docs.python.org/3.8/library/datetime.html#strftime-and-strptime-behavior)
+
+Append the file to you `automation.yaml`
+## Configuration.yaml
+
+Download [hass_configuration.yaml](files/homeassistant/hass_configuration.yaml "Home Assistant configuration yaml")
+
+To show the image date in the correct local date format you have to format it to your needs.
+
+```YAML
+sensor:
+  - platform: template
+    sensors:
+      picframe_image_date:
+        value_template: "{{ state_attr('sensor.picframe_image', 'EXIF DateTimeOriginal') | int | timestamp_custom('%d. %b. %Y %H:%M') }}"
+        friendly_name: "Datum"
+```
+
+The time format could be found here: [docs.python.org datetime](https://docs.python.org/3.8/library/datetime.html#strftime-and-strptime-behavior)
+
+Copy the sniplet to the appropriate section in you `configuration.yaml`
