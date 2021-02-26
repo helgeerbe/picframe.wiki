@@ -19,12 +19,13 @@
   - [Settings Card](#settings-card)
 - [Automation.yaml](#automationyaml)
 - [Configuration.yaml](#configurationyaml)
+- [Download](#download)
 
 ## Overview
 
 The image below shows the full integration of picture_frame into Home Assistant. A user friendly 'step-by-step' instruction will be published on Wolfgang's blog [www.thedigitalpictureframe.com](https://www.thedigitalpictureframe.com/) as soon this picture_frame version is released.
 
-Here we will only provide the required files for the integration.
+Here we will only provide the required files for [download](#download) and provide a rough 'How-To' for experienced Home Assistant users.
 
 [[/images/homeassistant/hass_overview.png | Overview Home Assistant integration of picture_frame]]
 
@@ -100,10 +101,10 @@ For date input you can also use the date picker helper. But this limits you to t
 [[/images/homeassistant/hass_picframe_directory.png | Helper directory]]
 ## Cards
 
-If you create a new card in Home Assistant you can switch from visual editing to yaml editor. Download the corresponding yaml-files and paste them in to the editor.
+If you create a new card in Home Assistant you can switch from visual editing to yaml editor. [Download](#download) the corresponding yaml-files and paste them in to the editor.
 ### Image Card
 
-Download [hass_card_image.yaml](files/homeassistant/hass_card_image.yaml "Home Assistant image card yaml")
+Open `hass_card_image.yaml`.
 
 Search for
 
@@ -118,7 +119,7 @@ and replace `myhost:9000` with the correct 'hostname' and 'port number'. If you 
 
 ### Filter Card
 
-Download [hass_card_filter.yaml](files/homeassistant/hass_card_filter.yaml "Home Assistant filter card yaml")
+Open `hass_card_filter.yaml`.
 
 Adjust date format, if needed. It has to correspondend to the regular expression in you [date_from](#picframe_date_from) / [date_to](#picframe_date_to) helper.
 
@@ -133,15 +134,15 @@ Adjust date format, if needed. It has to correspondend to the regular expression
 
 ### Text Overlay Card
 
-Download [hass_card_overlay.yaml](files/homeassistant/hass_card_overlay.yaml "Home Assistant overlay card yaml")
+Use 'hass_card_overlay.yaml'.
 
 ### Settings Card
 
-Download [hass_card_settings.yaml](files/homeassistant/hass_card_settings.yaml "Home Assistant settings card yaml")
+Use `hass_card_settings.yaml`.
 
 ## Automation.yaml
 
-Download [hass_automation.yaml](files/homeassistant/hass_automation.yaml "Home Assistant automation yaml")
+Open `hass_automation.yaml`.
 
 Search for
 
@@ -156,7 +157,7 @@ and change it to the date format you are expecting in [date_from](#picframe_date
 Append the file to your `automation.yaml`
 ## Configuration.yaml
 
-Download [hass_configuration.yaml](files/homeassistant/hass_configuration.yaml "Home Assistant configuration yaml")
+Open `hass_configuration.yaml`.
 
 To show the image date in the correct local date format you have to format it to your needs.
 
@@ -172,3 +173,7 @@ sensor:
 The time format could be found here: [docs.python.org datetime](https://docs.python.org/3.8/library/datetime.html#strftime-and-strptime-behavior)
 
 Copy the sniplet to the appropriate section in your `configuration.yaml`
+
+## Download
+
+Download the required yaml files as [homeasstant.tar.gz](files/homeassistant/homeasstant.tar.gz) or [homeassistant.zip](files/homeassistant.zip)
