@@ -23,32 +23,32 @@
 
 ## Overview
 
-The image below shows the full integration of picture_frame into Home Assistant. A user friendly 'step-by-step' instruction will be published on Wolfgang's blog [www.thedigitalpictureframe.com](https://www.thedigitalpictureframe.com/) as soon this picture_frame version is released.
+The image below shows the full integration of **PictureFrame** into Home Assistant. A user friendly 'step-by-step' instruction will be published on Wolfgang's blog [www.thedigitalpictureframe.com](https://www.thedigitalpictureframe.com/) as soon this **PictureFrame** version is released.
 
 Here we will only provide the required files for [download](#download) and provide a rough 'How-To' for experienced Home Assistant users.
 
-[[/images/homeassistant/hass_overview.png | Overview Home Assistant integration of picture_frame]]
+[[/images/homeassistant/hass_overview.png | Overview Home Assistant integration of picframe]]
 
 ## Preconditions
 
 - Home Assistant has to be up and running
 - Home Assistant device discovery has to be enabled (which by default is)
 - Home Assistant's mqtt interface has to be enabled and connected to your mqtt broker
-- picture_frame's mqtt interface has to be enabled and is connected to your mqtt broker
-- If you enabled SSL to connect to your Home Assistant instance, you have to enable SSL also in picture_frame's web server (if SSL is enabled, Home Assistant will always use SSL no matter if you call http or https to retrieve the images)
-- Home Assistant identifys picture_frame through its configured 'device_id'. Default is 'picframe'. This id has to be unique. So for a second picture_frame you have to change it. And accordingly all references to it in the following example scripts.
+- **PictureFrame**'s mqtt interface has to be enabled and is connected to your mqtt broker
+- If you enabled SSL to connect to your Home Assistant instance, you have to enable SSL also in **PictureFrame**'s web server (if SSL is enabled, Home Assistant will always use SSL no matter if you call http or https to retrieve the images)
+- Home Assistant identifys **PictureFrame** through its configured 'device_id'. Default is 'picframe'. This id has to be unique. So for a second **PictureFrame** you have to change it. And accordingly all references to it in the following example scripts.
 
 ## Home Assistant's Device Discovery
 
-If the [preconditions](#preconditions) are met. picture_frame will send on network connect auto discovery messages to Home Assistant.
+If the [preconditions](#preconditions) are met. **PictureFrame** will send on network connect auto discovery messages to Home Assistant.
 
-So after a while you schould find picture_frame in Home Assistants 'settings -> Integration -> MQTT -> devices'. Listed with its configured device_id which is by default 'picframe'.
+So after a while you schould find **PictureFrame** in Home Assistants 'settings -> Integration -> MQTT -> devices'. Listed with its configured device_id which is by default 'picframe'.
 
 In the device overview you should see all discoverd switches ans sensors.
 
 [[/images/homeassistant/hass_mqtt_device.png | Overview Home Assistant picframe device]]
 
-If anything goes wrong, or you delete an entity from picture_frame by mistake. Don't worry. You can delete the whole device and after a new connection of picture_frame it will appear again.
+If anything goes wrong, or you delete an entity from **PictureFrame** by mistake. Don't worry. You can delete the whole device and after a new connection of **PictureFrame** it will appear again.
 
 ## Helpers
 
@@ -115,7 +115,7 @@ Search for
 ...
 ```
 
-and replace `myhost:9000` with the correct 'hostname' and 'port number'. If you enabled SSL in picture_frame's webserver change `http`to `https`.
+and replace `myhost:9000` with the correct 'hostname' and 'port number'. If you enabled SSL in **PictureFrame**'s webserver change `http`to `https`.
 
 ### Filter Card
 
