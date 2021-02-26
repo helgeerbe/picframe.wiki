@@ -24,10 +24,10 @@ python3 -pip install picframe
 
 #### How
 
-The following commands will download the sources and install picture_frame in “editable” mode. That  means anny changes to the code will have immediate effect.
+The following commands will download the sources and install picframe in 'editable' mode. That  means anny changes to the code will have immediate effect.
 
 ```shell
-git clone https://github.com/helgeerbe/picture_frame.git
-cd picture_frame
+git clone https://github.com/helgeerbe/picframe.git
+cd picframe
 python3 -m pip install -e .
 ```

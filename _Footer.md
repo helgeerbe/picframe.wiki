@@ -1,2 +1,2 @@
-**The picture_frame project**
-[Wiki](https://github.com/helgeerbe/picture_frame/wiki) | [Slack](https://tbd)
+**The pi3d PictureFrame project**
+[Wiki](https://github.com/helgeerbe/picframe/wiki) | [Slack](https://tbd)
