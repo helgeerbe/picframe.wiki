@@ -15,7 +15,7 @@
 #### How
 
 ```shell
-python3 -pip install picframe
+python3 -m pip install picframe
 ```
 
 ### Sources for Developers
