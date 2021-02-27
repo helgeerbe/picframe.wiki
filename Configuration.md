@@ -63,10 +63,10 @@ reshuffle_num | 1 | times through before reshuffling
 time_delay | 200.0 | time between consecutive slide starts - can be changed by MQTT
 fade_time | 10.0 |change time during which slides overlap - can be changed by MQTT"
 shuffle | True |shuffle on reloading image files - can be changed by MQTT"
-image_attr | ['PICFRAME GPS', 'PICFRAME LOCATION', 'EXIF FNumber', 'EXIF ExposureTime', 'EXIF ISOSpeedRatings', 'EXIF FocalLength', 'EXIF DateTimeOriginal', 'Image Model', 'IPTC Caption/Abstract', 'IPTC Object Name', 'IPTC Keywords'] | image attributes send by MQTT, Keys are taken from exifread library, 'PICFRAME GPS' is special to retrieve GPS lon/lat, 'PICFRAME LOCATION' is special to retrieve geo reverse (load_geoloc hast to be True)
+image_attr | `['PICFRAME GPS', 'PICFRAME LOCATION', 'EXIF FNumber', 'EXIF ExposureTime', 'EXIF ISOSpeedRatings', 'EXIF FocalLength', 'EXIF DateTimeOriginal', 'Image Model', 'IPTC Caption/Abstract', 'IPTC Object Name', 'IPTC Keywords']` | image attributes send by MQTT, Keys are taken from exifread library, 'PICFRAME GPS' is special to retrieve GPS lon/lat, 'PICFRAME LOCATION' is special to retrieve geo reverse (load_geoloc hast to be True)
 load_geoloc | True | get location information from open street map
 locale | 'en_US.utf8' | "locale -a" shows the installed locales which could used
-key_list | [['tourism','amenity','isolated_dwelling'], ['suburb','village'], ['city','county'], ['region','state','province'], ['country']] |
+key_list | `[['tourism','amenity','isolated_dwelling'], ['suburb','village'], ['city','county'], ['region','state','province'], ['country']]` |
 geo_key | 'this_needs_to@be_changed' | use your email address
 db_file | '~/picframe_data/data/pictureframe.db3' | database used by **PictureFrame**
 portrait_pairs | False |
