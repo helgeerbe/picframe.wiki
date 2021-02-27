@@ -36,9 +36,9 @@ display_y | 0 | offset from top of screen (can be negative)
 display_w | null | width of display surface (null->None will use max returned by hardware)
 display_h | null | height of display surface
 use_glx | False | Set to True on linux with xserver running and no hardware 3d acceleration
-mat_images | True | Display images on an automatically generated background mat. False, no automatic image matting.
-mat_portraits_only | False | use background mat only for portraits 
-mat_type | None | The mat type. One of 'float', 'float_polaroid', 'float_color_wrap', 'single_bevel', 'double_bevel', or 'double_flat' (see auto_select_mat_type)
+
+mat_images | 0.01 | True, automatically mat all images. False, don't automatically mat any images. Real value, auto-mat all images with aspect ratio difference > than value
+  mat_type | null |A string containing the mat types to choose from when matting images. It can consist of any or all of 'float float_polaroid single_bevel double_bevel double_flat' (null or '' will use all mat types)
 outer_mat_color | None | Color of the outer mat as an RGB tuple (see auto_outer_mat_color)
 inner_mat_color | None | Color of the inner mat as an RGB tuple (see auto_inner_mat_color)
 mat_type | null | A string containing the mat types to choose from when matting images. It can consist of any or all of 'float float_polaroid single_bevel double_bevel double_flat' (null or '' will use all mat types)
