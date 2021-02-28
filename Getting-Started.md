@@ -17,6 +17,12 @@
 ```shell
 python3 -m pip install picframe
 ```
+If you see something like:
+
+```shell
+"The script picframe is installed in '/home/pi/.local/bin' which is not on PATH."
+```
+Reboot: `sudo reboot`
 
 ### Sources for Developers
 
