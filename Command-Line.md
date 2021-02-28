@@ -36,7 +36,7 @@ The data files folder `picframe_data` contains all the required data
 
 Folder | Content | Description
 --- | --- | ---
-`config` | `configuration_example.yaml` | Copy this file as `configuration.yaml` and configure it to your needs. This is needed to start `picframe`.
+`config` | `configuration_example.yaml` `configuration.yaml` | Open file `configuration.yaml` in an editor and configure it to your needs. This is needed to start `picframe`.
 `html` | html code | html content to control `picframe` over a simple browser interface.
 `data` | data files like fonts, shaders, mats, 'no image' image | If you are adventurous, you can modify these files. But be warned, `picframe` may no longer work properly.
 
