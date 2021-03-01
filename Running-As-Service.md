@@ -23,7 +23,7 @@ WantedBy=default.target
 
 The example shows how to run **PictureFrame** as systemd user service on a pi4 without GUI.
 
-On pi4 it is required to start X (the windows system). To start X as user pi you need to install: 
+On pi4 it is required to start X (the windows system). To start X as user pi on startup you need to install: 
 `apt-get install xserver-xorg-legacy` 
 
 Edit this file:
@@ -34,7 +34,7 @@ allowed_users=anybody
 needs_root_rights=yes
 ````
 
-This allows anybody to start X who can get root privileges ( like right to to `sudo`)
+This allows anybody to start X who can get root privileges ( like right to do `sudo`)
 
 
 
