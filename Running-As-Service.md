@@ -44,7 +44,7 @@ Create `~/.config/systemd/user/picframe.service`
 Description=PictureFrame on Pi4
 
 [Service]
-ExecStart=xinit /home/pi/.local/bin/picframe /home/pi/picframe_data/config/configuration.yaml
+ExecStart=xinit /home/pi/.local/bin/picframe /home/pi/picframe_data/config/configuration.yaml -- -s off -dpms -s noblank
 Restart=always
 
 [Install]
