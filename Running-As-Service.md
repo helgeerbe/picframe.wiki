@@ -1,6 +1,7 @@
 - [Running As Service on Pi3](#running-as-service-on-pi3)
+- [Running As Service on Pi4 Console only](#running-as-service-on-pi4-console-only)
 
-## Running As Service on Pi3
+## Running As Service on Pi3 (Console or GUI)
 
 The example shows how to run **PictureFrame** as systemd user service on a pi3.
 
@@ -17,6 +18,41 @@ Restart=always
 [Install]
 WantedBy=default.target
 ```
+
+## Running As Service on Pi4 Console only
+
+The example shows how to run **PictureFrame** as systemd user service on a pi4 without GUI.
+
+On pi4 it is required to start X (the windows system). To start X as user pi you need to install: 
+`apt-get install xserver-xorg-legacy` 
+
+Edit this file:
+`sudo nano /etc/X11/Xwrapper.config`
+
+````shell
+allowed_users=anybody
+needs_root_rights=yes
+````
+
+This allows anybody to start X who can get root privileges ( like right to to `sudo`)
+
+
+
+Create `~/.config/systemd/user/picframe.service`
+```init
+[Unit]
+Description=PictureFrame on Pi4
+
+[Service]
+ExecStart=xinit /home/pi/.local/bin/picframe /home/pi/picframe_data/config/configuration.yaml
+Restart=always
+
+[Install]
+WantedBy=default.target
+```
+
+
+## Controlling the service
 
 You have the following options:
 
