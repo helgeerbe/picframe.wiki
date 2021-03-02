@@ -5,7 +5,7 @@
   - [Sources for Developers](#sources-for-developers)
     - [When](#when-1)
     - [How](#how-1)
-  
+
 ## Sources or PIP Install?
 
 ### PIP Install the Easy Way
@@ -30,7 +30,7 @@ Reboot: `sudo reboot`
 
 #### How
 
-The following commands will download the sources and install picframe in 'editable' mode. That  means anny changes to the code will have immediate effect.
+The following commands will download the sources and install picframe in 'editable' mode. That  means any changes to the code will have immediate effect.
 
 ```shell
 git clone https://github.com/helgeerbe/picframe.git
