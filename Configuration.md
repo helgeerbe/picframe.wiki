@@ -37,15 +37,13 @@ display_w | null | width of display surface (null->None will use max returned by
 display_h | null | height of display surface
 use_glx | False | Set to True on linux with xserver running and no hardware 3d acceleration
 mat_images | 0.01 | True, automatically mat all images. False, don't automatically mat any images. Real value, auto-mat all images with aspect ratio difference > than value
-  mat_type | null |A string containing the mat types to choose from when matting images. It can consist of any or all of 'float float_polaroid single_bevel double_bevel double_flat' (null or '' will use all mat types)
-outer_mat_color | None | Color of the outer mat as an RGB tuple (see auto_outer_mat_color)
-inner_mat_color | None | Color of the inner mat as an RGB tuple (see auto_inner_mat_color)
-mat_type | null | A string containing the mat types to choose from when matting images. It can consist of any or all of 'float float_polaroid single_bevel double_bevel double_flat' (null or '' will use all mat types)
-outer_mat_color | null | Color of the outer mat as an RGB list. null will auto-select a reasonable color based on the image.
-inner_mat_color | null | Color of the inner mat as an RGB list. null will auto-select a reasonable color based on the image.
+mat_type | null | A string containing the mat types to (randomly) choose from when matting images. It can consist of any or all of 'float float_polaroid float_color_wrap single_bevel double_bevel double_flat' (null or '' will use all mat types)
+outer_mat_color | null | Color of the outer mat as an RGB list. null will auto-select a reasonable color from the image itself.
+inner_mat_color | null | Color of the inner mat as an RGB list. null will auto-select a reasonable color from the image itself.
 outer_mat_border | 75 | Minimum outer mat border in pixels
 inner_mat_border | 40 | Minimum inner mat border in pixels (for styles that use it)
-use_mat_texture | True | True uses a mat texture. False creates a solid color mat
+outer_mat_use_texture | True | True uses a texture for the outer mat. False creates a solid-color outer mat.
+inner_mat_use_texture | False | True uses a texture for the inner mat. False creates a solid-color inner mat.
 mat_resource_folder | '~/picframe_data/data/mat' | Folder containing mat image files
 codepoints | "1234567890AÄÀÆÅÃBCÇDÈÉÊEËFG HIÏÍJKLMNÑOÓÖÔŌØPQRSTUÚÙÜVWX YZaáàãæåäbcçdeéèêëfghiíïjklmn ñoóôōøöpqrsßtuúüvwxyz., _-+*()&/`´'•" | limit to 121 ie 11x11 grid_size
 
