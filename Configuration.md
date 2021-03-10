@@ -27,7 +27,6 @@ show_text_fm | '%b %d, %Y' | format to show date over the image
 show_text_tm | 20.0 | time to show text over image with file name
 show_text_sz | 40 | text character size
 show_text | "title caption name date folder location" | show text, include combination of words: "title", "caption", "name", "date", "location", "folder"
-text_width | 70 | width to wrap
 fit | False | shrink to fit screen (i.e. don't crop")
 auto_resize | True | set this to False if you want to use 4K resolution on Raspberry Pi 4. You should ensure your images are the correct size for the display.
 kenburns | False | will set fit->False and blur_edges->False"
