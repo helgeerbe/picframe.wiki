@@ -6,17 +6,24 @@ While the configuration of **PictureFrame** is done in a separate config file ('
 
 Exactly how you do this will depend if you did a 'PIP install' or using the sources.
 
-For example, with 'PIP install' you can run `picframe` from anywhere on the console, because a starter script is installedd unter `~/.local/bin/picframe` To get a short help for the command line options just type:
+For example, with 'PIP install' you can run `picframe` from anywhere on the console, because a starter script is installed under `~/.local/bin/picframe` To get a short help for the command line options just type:
 
 ````shell
 picframe -h
 ````
+Standard installation to `~/picframe_data` (note the `.` period at the end) This
+command will ask various questions and modify the configuration.yaml file for you.
+```shell
+cd ~
+picframe -i .
+```
 
-Using the sources you have to do this:
+If you downloaded the source using git clone you have to do this:
 
 ````shell
 cd /path/to/my/sources/picframe
 python3 -m picframe.start -h
+python3 -m picframe.start -i ~/
 ````
 
 ---
