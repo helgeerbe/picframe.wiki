@@ -12,7 +12,7 @@ The configuration is divided into different sections:
 
 ### Viewer
 
-Parameter | Devault Value | Description
+Parameter | Default Value | Description
 --- | --- | ---
 blur_amount | 12 | larger values than 12 will increase processing load quite a bit
 blur_zoom | 1.0 | must be >= 1.0 which expands the backgorund to just fill the space around the image
