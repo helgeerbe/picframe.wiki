@@ -21,7 +21,7 @@ edge_alpha | 0.5 | background colour at edge. 1.0 will show reflection of image
 fps | 20.0 | 
 background | [0.2, 0.2, 0.3, 1.0] | RGBA to fill edges when fitting
 blend_type | "blend" | choices={"blend", "burn", "bump"}, type of blend the shader can do
-font_file | "~/picframe_data/data/fonts/NotoSans-Regular.ttf" |
+font_file | "~/picframe_data/data/fonts/NotoSans-Regular.ttf" | Font used to display any defined text overlay information.
 shader | "~/picframe_data/data/shaders/blend_new" |
 show_text_fm | '%b %d, %Y' | format to show date over the image
 show_text_tm | 20.0 | time (seconds) to show any defined text overlay information
