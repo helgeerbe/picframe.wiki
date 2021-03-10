@@ -6,7 +6,7 @@
 
 ## configuration.yaml
 
-By default **PictureFrame** reads its configuration from `~/picframe_data/config/configuration.yaml` . To use an other file or path you can provide the config file as the first parameter `picframe this/leads/to/my/config.yaml`. Most parameters have default values, if not provided in the config file.
+By default, **PictureFrame** reads its configuration from `~/picframe_data/config/configuration.yaml` . To use another file or path you can provide the config file as the first parameter `picframe this/leads/to/my/config.yaml`. Most parameters have default values if not provided in the config file.
 
 The configuration is divided into different sections:
 
