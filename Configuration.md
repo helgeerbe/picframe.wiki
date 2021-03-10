@@ -21,12 +21,12 @@ edge_alpha | 0.5 | background colour at edge. 1.0 will show reflection of image
 fps | 20.0 | 
 background | [0.2, 0.2, 0.3, 1.0] | RGBA to fill edges when fitting
 blend_type | "blend" | choices={"blend", "burn", "bump"}, type of blend the shader can do
-font_file | "~/picframe_data/data/fonts/NotoSans-Regular.ttf" | Font used to display any defined text overlay information.
+font_file | "~/picframe_data/data/fonts/NotoSans-Regular.ttf" | font used to display any defined text overlay information
 shader | "~/picframe_data/data/shaders/blend_new" |
-show_text_fm | '%b %d, %Y' | format to show date over the image
+show_text_fm | '%b %d, %Y' | format of date values when displayed in text overlay
 show_text_tm | 20.0 | time (seconds) to show any defined text overlay information
 show_text_sz | 40 | text character size
-show_text | "title caption name date folder location" | Defines the content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
+show_text | "title caption name date folder location" | The content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
 fit | False | shrink to fit screen (i.e. don't crop)
 auto_resize | True | set this to False if you want to use 4K resolution on Raspberry Pi 4. You should ensure your images are the correct size for the display.
 kenburns | False | Ken Burns motion effect. If True, will set fit->False and blur_edges->False
