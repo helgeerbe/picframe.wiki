@@ -18,7 +18,7 @@ blur_amount | 12 | values larger than 12 will increase processing load considera
 blur_zoom | 1.0 | must be >= 1.0 which expands the background to just fill the space around the image
 blur_edges | False | use blurred version of image to fill edges - will override FIT = False
 edge_alpha | 0.5 | background colour at edge. 1.0 will show reflection of image
-fps | 20.0 | 
+fps | 20.0 |
 background | [0.2, 0.2, 0.3, 1.0] | RGBA to fill edges when fitting
 blend_type | "blend" | choices={"blend", "burn", "bump"}, type of blend the shader can do
 font_file | "~/picframe_data/data/fonts/NotoSans-Regular.ttf" | font used to display any defined text overlay information
@@ -27,6 +27,8 @@ show_text_fm | '%b %d, %Y' | format of date values when displayed in text overla
 show_text_tm | 20.0 | time (seconds) to show any defined text overlay information
 show_text_sz | 40 | text character size
 show_text | "title caption name date folder location" | The content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
+text_width | 70 | width to wrap
+text_justify | "L" | text justification "L", "C" or "R"
 fit | False | shrink to fit screen (i.e. don't crop)
 auto_resize | True | set this to False if you want to use 4K resolution on Raspberry Pi 4. You should ensure your images are the correct size for the display.
 kenburns | False | Ken Burns motion effect. If True, will set fit->False and blur_edges->False
@@ -43,7 +45,7 @@ outer_mat_border | 75 | Minimum outer mat border in pixels
 inner_mat_border | 40 | Minimum inner mat border in pixels (for styles that use it)
 outer_mat_use_texture | True | True uses a texture for the outer mat. False creates a solid-color outer mat.
 inner_mat_use_texture | False | True uses a texture for the inner mat. False creates a solid-color inner mat.
-mat_resource_folder | '~/picframe_data/data/mat' | Folder containing mat image files
+mat_resource_folder | "~/picframe_data/data/mat" | Folder containing mat image files
 codepoints | "1234567890AÄÀÆÅÃBCÇDÈÉÊEËFG HIÏÍJKLMNÑOÓÖÔŌØPQRSTUÚÙÜVWX YZaáàãæåäbcçdeéèêëfghiíïjklmn ñoóôōøöpqrsßtuúüvwxyz., _-+*()&/`´'•" | limit to 121 ie 11x11 grid_size
 
 ### Model
@@ -60,10 +62,10 @@ time_delay | 200.0 | time between consecutive slide starts - can be changed by M
 fade_time | 10.0 |change time during which slides overlap - can be changed by MQTT
 shuffle | True |shuffle on reloading image files - can be changed by MQTT
 image_attr | `['PICFRAME GPS', 'PICFRAME LOCATION', 'EXIF FNumber', 'EXIF ExposureTime', 'EXIF ISOSpeedRatings', 'EXIF FocalLength', 'EXIF DateTimeOriginal', 'Image Model', 'IPTC Caption/Abstract', 'IPTC Object Name', 'IPTC Keywords']` | image attributes send by MQTT, Keys are taken from exifread library, 'PICFRAME GPS' is special to retrieve GPS lon/lat, 'PICFRAME LOCATION' is special to retrieve geo reverse (load_geoloc hast to be True)
-load_geoloc | True | get location information from open street map
+load_geoloc | False | get location information from open street map NB if you switch this on (recommended)
+geo_key | 'this_needs_to@be_changed' | then you **MUST** change the geo_key to something unique to you i.e. use your email address
 locale | 'en_US.utf8' | "locale -a" shows the installed locales which can be used
 key_list | `[['tourism','amenity','isolated_dwelling'], ['suburb','village'], ['city','county'], ['region','state','province'], ['country']]` |
-geo_key | 'this_needs_to@be_changed' | use your email address
 db_file | '~/picframe_data/data/pictureframe.db3' | database used by **PictureFrame**
 portrait_pairs | False | True to display portrait oriented images in pairs. False to display portrait oriented images singly.
 log_level | 'WARNING' | could be 'DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'
