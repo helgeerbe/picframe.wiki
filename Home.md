@@ -1,13 +1,5 @@
 ## PictureFrame powered by pi3d
 
----
-
-**NOTE**
-
-All documentation on this wiki is refering to the upcomming release of **PictureFrame**. Which will currently developed in the `dev` branch.
-
----
-
 - [PictureFrame powered by pi3d](#pictureframe-powered-by-pi3d)
 - [What Is PictureFrame?](#what-is-pictureframe)
 - [History of PictureFrame](#history-of-pictureframe)
