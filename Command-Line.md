@@ -6,7 +6,7 @@
 
 ## Running From Command Line
 
-For testing purposes you can run **PictureFrame** from command line. But for generall usage we highly recommend to run **PictureFrame** as a [service](Running-As-Service.md).
+For testing purposes you can run **PictureFrame** from command line. But for generall usage we highly recommend to run **PictureFrame** as a [service](https://github.com/helgeerbe/picframe/wiki/Running%20As%20Service).
 ### Pi3
 
 Assuming you ran the install operation to create `picframe_data/` in your home directory:
