@@ -1,5 +1,30 @@
+- [Running From Command Line](#running-from-command-line)
+  - [Pi3](#pi3)
+  - [RPi4](#rpi4)
 - [Command Line Options](#command-line-options)
 - [Data Files](#data-files)
+
+## Running From Command Line
+
+For testing purposes you can run **PictureFrame** from command line. But for generall usage we highly recommend to run **PictureFrame** as a [service](Running-As-Service.md).
+### Pi3
+
+Assuming you ran the install operation to create `picframe_data/` in your home directory:
+
+```shell
+picframe ~/picframe_data/config/configuration.yaml
+```
+
+### RPi4
+
+From the desktop with attached keyboard this will be the same as for the Pi3.
+However over ssh or without the desktop (which will need to be turned off when
+starting automatically i.e. set boot to command line) it is required to start X (the windows system) and, for the moment, that needs to be done by root to enable the correct
+graphics drivers:
+
+```shell
+sudo xinit /usr/bin/python3 /home/pi/picframe_data/run_start.py /home/pi/picframe_data/config/configuration.yaml
+```
 
 ## Command Line Options
 While the configuration of **PictureFrame** is done in a separate config file ('configuration.yaml'), there are still some command line options you might need to get started.  
