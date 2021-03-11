@@ -59,7 +59,7 @@ Short  | Long Name | Command | Example
 --- | --- | ---  | ---
 `-h` | `--help` | shows all command line options |
 `-v` | `--version` | print version info of picframe and its required packages  |`picframe -v`<br>picframe version:  1.0.0<br><br>Checking required packages......<br>PIL :  7.2.0<br>exifread :  2.3.2<br>pi3d :  2.42<br>aml :  5.3.1<br>paho.mqtt :  1.5.1<br>iptcinfo3 :  2.1.4<br>numpy :  1.19.5<br>ninepatch : installed, but no version info<br><br>Checking optional packages......<br>pyheif :  0.5.1
-`-i DESTINATION_DIRECTORY` | `--initialize DESTINATION_DIRECTORY`|              creates standard file structure for picframe in destination directory | `picframe -i .`<br>creates the folder `picframe_data` which contains the required data files
+`-i DESTINATION_DIRECTORY` | `--initialize DESTINATION_DIRECTORY`|              creates standard file structure for picframe in destination directory | `picframe -i .`<br>creates the folder `picframe_data` in current directory which contains the required data files
 configfile | | `configuration.yaml` which contains all the configuration for `picframe` | `picframe ~/picframe_data/config/configuration.yaml`
 
 ## Data Files
