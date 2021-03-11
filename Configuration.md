@@ -27,7 +27,6 @@ show_text_fm | '%b %d, %Y' | format of date values when displayed in text overla
 show_text_tm | 20.0 | time (seconds) to show any defined text overlay information
 show_text_sz | 40 | text character size
 show_text | "title caption name date folder location" | The content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
-text_width | 70 | width to wrap
 text_justify | "L" | text justification "L", "C" or "R"
 fit | False | shrink to fit screen (i.e. don't crop)
 auto_resize | True | set this to False if you want to use 4K resolution on Raspberry Pi 4. You should ensure your images are the correct size for the display.
