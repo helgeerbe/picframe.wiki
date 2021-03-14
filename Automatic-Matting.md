@@ -1,4 +1,5 @@
-When active, the automatic matting system will dynamically generate digital mats for your images as they are displayed (the image files themselves are not modified in any way).
+When active, the automatic matting system will dynamically generate digital mats for your images as they are displayed (the image files themselves are not modified in any way). See the end of this page for visual examples of the various matting styles.
+
 ## Activating the matting system
 
 The matting system can be activated by the configuration option `mat_images`. It can be set in one of three ways:
