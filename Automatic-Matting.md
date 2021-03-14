@@ -1,7 +1,7 @@
 When active, the automatic matting system will dynamically generate digital mats for your images as they are displayed (the image files themselves are not modified in any way).
 ## Activating the matting system
 
-The matting system is controlled by the configuration option `mat_images`. It can be set in one of three ways:
+The matting system can be activated by the configuration option `mat_images`. It can be set in one of three ways:
 
 1. False - this disables the matting system and no images will be matted.
 2. True - this enables the matting system and all images will be matted.
@@ -52,24 +52,24 @@ Here, the original image is simply _floated_ above a background mat.
 ### The `float_polaroid` style
 This style is similar to the above `float` style, except the image is wrapped with a white, poloroid-style frame.
 
-![float style](images/automat/float_polaroid.jpg)
+![float polaroid style](images/automat/float_polaroid.jpg)
 
 ### The `float_color_wrap` style
 This is another style based on the simple `float` style. However, in this case, the image is wrapped with a subtly highlighted, colorized frame.
 
-![float style](images/automat/float_color_wrap.jpg)
+![float color wrap style](images/automat/float_color_wrap.jpg)
 
 ### The `single_bevel` style
 A single mat with a bevel-cut style.
 
-![float style](images/automat/single_bevel.jpg)
+![single bevel style](images/automat/single_bevel.jpg)
 
 ### The `double_bevel` style
 A double mat with a bevel-cut style.
 
-![float style](images/automat/double_bevel.jpg)
+![double bevel style](images/automat/double_bevel.jpg)
 
 ### The `double_flat` style
 A double mat with a flat-cut style.
 
-![float style](images/automat/double_flat.jpg)
+![double flat style](images/automat/double_flat.jpg)
