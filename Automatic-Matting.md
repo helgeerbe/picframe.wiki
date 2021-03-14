@@ -29,6 +29,8 @@ If the `inner_mat_color` value is set to `null`, the inner mat color is created 
 
 To define specific colors for the outer mat or the inner mat, define these properties as an RGB list, with each component falling in the 0-255 range. For example, a solid red mat could be defined as `[255, 0, 0]`.
 
+Additionally, other colors used in some small details of the mats are automatically generated as variations of the chosen `outer_mat_color`.
+
 ## Mat Borders
 
 The minimum size of the mat borders can be set using the `outer_mat_border` and `inner_mat_border` configuration options. As with the `inner_mat_color` option mentioned above, only some mat styles use the `inner_mat_border` property. These values are in pixel units.
