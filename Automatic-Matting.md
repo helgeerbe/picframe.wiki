@@ -7,7 +7,7 @@ The matting system can be activated by the configuration option `mat_images`. It
 2. True - this enables the matting system and all images will be matted.
 3. A *REAL* value that controls whether a given image is matted or not. The value is a percentage (0.01 = 1%) and represents a differece between the aspect ratio of the display and the aspect ratio of the current image. If those values are different by more than the specified percentage, the image will be matted. If the difference is less than or equal to the specified percentage, the image will not be matted. This allows you to only mat images that don't closely fit the aspect ratio of your display.
 
-## Matting Styles
+## Mat Styles
 
 The available matting styles are controlled by the configuration option `mat_types`. The value is a single string of mat type names and can include any or all of the following:
 
@@ -19,7 +19,7 @@ When a mat is generated for viewing, the style is randomly selected from the str
 
 An example of each matting style is provided later in this page.
 
-## Matting Colors
+## Mat Colors
 
 The colors used in the mats are controlled by the configuration options `outer_mat_color` and `inner_mat_color`. Note, all mat styles use the `outer_mat_color` option, but only some styles use the `inner_mat_color` option.
 
@@ -43,7 +43,7 @@ The generated mats can use either a colorized texture or a solid-fill color. Tha
 * If the configuration option `portrait_pairs` is active, any automatic color selection is calculated from the left-hand image of the portrait pair.
 * Currently, the matting system does not dynamically resize the width of the various _decorations_ (bevels, shadows, highlights, ...) used during matting based on the display resolution. These decorations are designed to look _as intended_ on a standard HD display (1920x1080). On displays with higher or lower resolution, the width of the various decorations will be narrower or wider than intended. This will likely be improved in a future release.
 
-## Matting Style Examples
+## Mat Style Examples
 ### The `float` style
 Here, the original image is simply _floated_ above a background mat.
 
