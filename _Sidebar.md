@@ -5,7 +5,7 @@
 * [Running As Service](https://github.com/helgeerbe/picframe/wiki/Running%20As%20Service)
 * [Control Interfaces](https://github.com/helgeerbe/picframe/wiki/Control%20Interfaces)
 * [Effects & Styles](https://github.com/helgeerbe/picframe/wiki/Effects%20%26%20Styles)
-* [Automatic Matting](https://github.com/helgeerbe/picframe/wiki/Automatic%20%26%20Matting)
+* [Automatic Matting](https://github.com/helgeerbe/picframe/wiki/Automatic-Matting)
 * [Homeassistant Integration](https://github.com/helgeerbe/picframe/wiki/Homeassistant)
 * [FAQ : User](https://github.com/helgeerbe/picframe/wiki/FAQ%20:%20User)
 * [FAQ : Developer](https://github.com/helgeerbe/picframe/wiki/FAQ%20:%20Developer)
