@@ -41,6 +41,7 @@ The generated mats can use either a colorized texture or a solid-fill color. Thi
 
 * If the configuration option `portrait_pairs` is active, both images in a portrait pair will use the same mat style.
 * If the configuration option `portrait_pairs` is active, any automatic color selection is calculated from the left-hand image of the portrait pair.
+* The simulated lighting used to generate the mat details (highlights, shadows, bevel variations) is fixed and is assumed to come from the upper-left. That puts inner shadows on the top and left edges and outer shadows on the bottom and right edges. This might require some improvement in the future.
 * Currently, the matting system does not dynamically resize the width of the various _decorations_ (bevels, shadows, highlights, ...) used during matting based on the display resolution. These decorations are designed to look _as intended_ on a standard HD display (1920x1080). On displays with higher or lower resolution, the width of the various decorations will be narrower or wider than intended. This will likely be improved in a future release.
 
 ## Mat Style Examples
@@ -50,7 +51,7 @@ Here, the original image is simply _floated_ above a background mat.
 ![float style](images/automat/float.jpg)
 
 ### The `float_polaroid` style
-This style is similar to the above `float` style, except the image is wrapped with a white, poloroid-style frame.
+This style is similar to the above `float` style, except the image is wrapped with a white, polaroid-style frame.
 
 ![float polaroid style](images/automat/float_polaroid.jpg)
 
