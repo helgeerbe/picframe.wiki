@@ -7,7 +7,10 @@
 
 The example shows how to run **PictureFrame** as systemd user service on a pi3.
 
-Create `~/.config/systemd/user/picframe.service`
+```shell
+mkdir ~/.config/systemd/user/ -p
+nano ~/.config/systemd/user/picframe.service
+```
 
 ```init
 [Unit]
