@@ -4,9 +4,9 @@ When active, the automatic matting system will dynamically generate digital mats
 
 The matting system can be activated by the configuration option `mat_images`. It can be set in one of three ways:
 
-1. False - this disables the matting system and no images will be matted.
-2. True - this enables the matting system and all images will be matted.
-3. A *REAL* value that controls whether a given image is matted or not. The value is a percentage (0.01 = 1%) and represents a differece between the aspect ratio of the display and the aspect ratio of the current image. If those values are different by more than the specified percentage, the image will be matted. If the difference is less than or equal to the specified percentage, the image will not be matted. This allows you to only mat images that don't closely fit the aspect ratio of your display.
+1. `False` - this disables the matting system and no images will be matted.
+2. `True` - this enables the matting system and all images will be matted.
+3. A `REAL` value that controls whether a given image is matted or not. The value is a percentage (0.01 = 1%) and represents a differece between the aspect ratio of the display and the aspect ratio of the current image. If those values are different by more than the specified percentage, the image will be matted. If the difference is less than or equal to the specified percentage, the image will not be matted. This allows you to only mat images that don't closely fit the aspect ratio of your display.
 
 ## Mat Styles
 
