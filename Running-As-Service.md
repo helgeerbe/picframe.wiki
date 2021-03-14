@@ -55,7 +55,7 @@ After=multi-user.target
 Type=idle
 
 User=root
-ExecStart=xinit /usr/bin/python3 /home/pi/picframe/run_start.py /home/pi/picframe_data/config/configuration.yaml
+ExecStart=xinit /usr/bin/python3 /home/pi/picframe_data/run_start.py /home/pi/picframe_data/config/configuration.yaml
 
 #Restart=always
 
