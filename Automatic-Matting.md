@@ -45,6 +45,9 @@ The generated mats can use either a colorized texture or a solid-fill color. Thi
 * Currently, the matting system does not dynamically resize _decoration_ widths (bevels, shadows, highlights) based on the display resolution. The decorations are designed to look _as intended_ on a standard HD display (1920x1080). On displays with higher or lower resolution, the width of the various decorations will be narrower or wider than intended. This will likely be improved in a future release.
 
 ## Mat Style Examples
+
+While it's difficult to see the matting details in these small samples, they should provide some insight into the available styles.
+
 ### The `float` style
 Here, the original image is simply _floated_ above a background mat.
 
