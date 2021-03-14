@@ -17,7 +17,7 @@ nano ~/.config/systemd/user/picframe.service
 Description=PictureFrame on Pi3
 
 [Service]
-ExecStart=/home/pi/.local/bin/picframe ~/picframe/config/configuration.yaml
+ExecStart=/home/pi/.local/bin/picframe ~/picframe_data/config/configuration.yaml
 Restart=always
 
 [Install]
