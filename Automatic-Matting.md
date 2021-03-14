@@ -35,7 +35,7 @@ The minimum size of the mat borders can be set using the `outer_mat_border` and 
 
 ## Mat Textures
 
-The generated mats can use either a colorized texture or a solid-fill color. That choice is controlled by the `outer_mat_use_texture` and `inner_mat_use_texture` options. These are boolean values and should be set to `True` or `False`. If `True`, a provided texture is used for the mats. If `False` a simple, solid color is used instead. By default, the outer  mat uses a texture and the inner mat uses a solid color.
+The generated mats can use either a colorized texture or a solid-fill color. This is controlled by the `outer_mat_use_texture` and `inner_mat_use_texture` options. These are boolean values and should be set to `True` or `False`. If `True`, a provided texture is used for the mats. If `False` a simple, solid color is used instead. By default, the outer  mat uses a texture and the inner mat uses a solid color.
 
 ## Additional Notes
 
