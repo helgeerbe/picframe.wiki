@@ -77,6 +77,6 @@ A double mat with a bevel-cut style.
 ![double bevel style](images/automat/double_bevel.jpg)
 
 ### The `double_flat` style
-A double mat with a flat-cut style.
+Another double-mat style, but here the image is placed directly on top of the inner mat rather than being floated above it.
 
 ![double flat style](images/automat/double_flat.jpg)
