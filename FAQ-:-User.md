@@ -1,7 +1,7 @@
 
+- [Automount USB Stick](#automount-usb-stick)
 # Automount USB Stick
 
-OK, this worked for me.
 Precondition is boot to console (booting to Desktop will lead to an automount of usb sticks)
 
 ````
@@ -58,4 +58,4 @@ If you plug in your stick, a folder under `/home/pi/Pictures/usb` appears, which
 **Remark**
 It's important, that the '.mout' service is not enabled. Otherwise the raspbery tries to mount the stick on boot. That is OK, if you plan to use it as a permanent device. But '.automount' needs '.mount'.  And for permanent mounted devices, you wouldn't need of course the '.automount' file.
 
-Would be good, if you can test this.
+Would be good, if others can test this.
