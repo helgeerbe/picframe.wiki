@@ -29,7 +29,6 @@ show_text_sz | 40 | text character size
 show_text | "title caption name date folder location" | The content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
 text_justify | "L" | text justification "L", "C" or "R"
 fit | False | shrink to fit screen (i.e. don't crop)
-auto_resize | True | set this to False if you want to use 4K resolution on Raspberry Pi 4. You should ensure your images are the correct size for the display.
 kenburns | False | Ken Burns motion effect. If True, will set fit->False and blur_edges->False
 display_x | 0 | pixel offset from left of screen (can be negative)
 display_y | 0 | pixel offset from top of screen (can be negative)
@@ -45,7 +44,6 @@ inner_mat_border | 40 | Minimum inner mat border in pixels (for styles that use 
 outer_mat_use_texture | True | True uses a texture for the outer mat. False creates a solid-color outer mat.
 inner_mat_use_texture | False | True uses a texture for the inner mat. False creates a solid-color inner mat.
 mat_resource_folder | "~/picframe_data/data/mat" | Folder containing mat image files
-codepoints | "1234567890AÄÀÆÅÃBCÇDÈÉÊEËFG HIÏÍJKLMNÑOÓÖÔŌØPQRSTUÚÙÜVWX YZaáàãæåäbcçdeéèêëfghiíïjklmn ñoóôōøöpqrsßtuúüvwxyz., _-+*()&/`´'•" | limit to 121 ie 11x11 grid_size
 
 ### Model
 
@@ -60,6 +58,7 @@ reshuffle_num | 1 | times through before reshuffling
 time_delay | 200.0 | time between consecutive slide starts - can be changed by MQTT
 fade_time | 10.0 |change time during which slides overlap - can be changed by MQTT
 shuffle | True |shuffle on reloading image files - can be changed by MQTT
+sort_cols | 'fname ASC' | Can be any columns in the table with optional ASC or DESC separated by commas (fname, last_modified, file_id, orientation, exif_datetime, f_number, exposure_time, iso, focal_length, make, model, lens, rating, latitude, longitude, width, height, title, caption, tags, is_portrait, location).
 image_attr | `['PICFRAME GPS', 'PICFRAME LOCATION', 'EXIF FNumber', 'EXIF ExposureTime', 'EXIF ISOSpeedRatings', 'EXIF FocalLength', 'EXIF DateTimeOriginal', 'Image Model', 'IPTC Caption/Abstract', 'IPTC Object Name', 'IPTC Keywords']` | image attributes send by MQTT, Keys are taken from exifread library, 'PICFRAME GPS' is special to retrieve GPS lon/lat, 'PICFRAME LOCATION' is special to retrieve geo reverse (load_geoloc hast to be True)
 load_geoloc | False | get location information from open street map NB if you switch this on (recommended)
 geo_key | 'this_needs_to@be_changed' | then you **MUST** change the geo_key to something unique to you i.e. use your email address
