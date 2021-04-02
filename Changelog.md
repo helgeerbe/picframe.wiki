@@ -1,6 +1,16 @@
+- [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2021.04.02
+
+**changes in configuration.yaml run `picframe -i`**
+
+- PictureFrame requires pi3d v2.44
+- more flexibility for sorting when shuffle False
+- filter allow boolean combinations (not NOT but AND, OR and brackets)
+- hiden '.' folders will not published via mqtt
+- 'codepoints' and 'auto_resize' in 'configuration.yaml' became obsolete
 ## 2021.03.20
 
 - Invalid EXIF date format causes exception in get_exif_info ([#72](https://github.com/helgeerbe/picframe/issues/72))
