@@ -4,6 +4,7 @@
 - [Helpers](#helpers)
   - [input_number](#input_number)
     - [picframe.time_delay](#picframetime_delay)
+    - [picframe.fade_time](#picframefade_time)
     - [picframe.brightness](#picframebrightness)
   - [input_text](#input_text)
     - [picframe_date_from](#picframe_date_from)
@@ -61,6 +62,10 @@ Unfortunatele Home Assistant doesn't provide a YAML import for helpers. You have
 #### picframe.time_delay
 
 [[/images/homeassistant/hass_picframe_time_delay.png | Helper time delay]]
+
+#### picframe.fade_time
+
+[[/images/homeassistant/hass_picframe_fade_time.png | Helper fade time]]
 
 #### picframe.brightness
 
