@@ -72,7 +72,10 @@ input_text support regular expressions. They are used to enter a valid date form
 
 Country | Format | Regex
 --- | --- | ---
-Germany | dd.mm.yy | `^(0[1-9]\|[12][0-9]\|3[01])\.(0[1-9]\|1[012])\.\d{4}$`
+Germany | dd.mm.yyyy | `^(0[1-9]\|[12][0-9]\|3[01])\.(0[1-9]\|1[012])\.\d{4}$`
+US | mm/dd/yyyy | `^(0[1-9]\|1[012])\/(0[1-9]\|[12][0-9]\|3[01])\/\d{4}$`
+US | yyyy-mm-dd | `^\d{4}-(0[1-9]\|1[012])-(0[1-9]\|[12][0-9]\|3[01])$`
+en | dd/mm/yyyy | `^(0[1-9]\|[12][0-9]\|3[01])\/(0[1-9]\|1[012])\/\d{4}$`
 
 If you define other date formats please share them with us, so we can extend the list. To test the regex I find this site very helpful [regex101.com](https://regex101.com/r/acvpss/1)
 
