@@ -1,7 +1,14 @@
+- [2021.05.02](#20210502)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2021.05.02
+
+- purge files no longer happens automatically - has to explicitly called
+- require pi3d v2.45 to stop image resizing i.e. 4k
+- some database and schema clean up
+  
 ## 2021.04.02
 
 **changes in configuration.yaml run `picframe -i`**
