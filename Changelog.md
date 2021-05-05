@@ -1,9 +1,13 @@
-- [2021.05.02](#20210502)
+- [2021.05.05](#20210505)
+- [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
-## 2021.05.02
+## 2021.05.05
+
+- hotfix for release 2021.05.02 which breakes picframe
+## <s>2021.05.02</s> (<span style="color:red">yanked</span>)
 
 - purge files no longer happens automatically - has to explicitly called
 - require pi3d v2.45 to stop image resizing i.e. 4k
