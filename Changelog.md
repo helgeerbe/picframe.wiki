@@ -6,7 +6,7 @@
 
 ## 2021.05.05
 
-- hotfix for release 2021.05.02 which breakes picframe
+- hotfix for release 2021.05.02 which breakes picframe ([#110](https://github.com/helgeerbe/picframe/issues/110))
 ## <s>2021.05.02</s> (<span style="color:red">yanked</span>)
 
 - purge files no longer happens automatically - has to explicitly called
