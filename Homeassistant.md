@@ -21,6 +21,8 @@
 - [Automation.yaml](#automationyaml)
 - [Configuration.yaml](#configurationyaml)
 - [Download](#download)
+  - [Changelog](#changelog)
+    - [2021.06.07](#20210607)
 
 ## Overview
 
@@ -184,4 +186,11 @@ Copy the sniplet to the appropriate section in your `configuration.yaml`
 
 ## Download
 
-Download the required yaml files as [homeasstant.tar.gz](files/homeassistant/homeasstant.tar.gz) or [homeassistant.zip](files/homeassistant.zip)
+Download the required yaml files [homeassistant.zip](files/homeassistant.zip)
+
+### Changelog
+
+#### 2021.06.07 
+
+- automations check now, if sensors ar available
+- fix brightness controll for correct settings
