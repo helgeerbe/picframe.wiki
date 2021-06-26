@@ -1,8 +1,18 @@
+- [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
+
+## 2021.06.26
+
+**changes in configuration.yaml run `picframe -i`**
+
+- fix issue [#115](https://github.com/helgeerbe/picframe/issues/115): unable to toggle directory overlay via MQTT
+- error trapping in exif getting
+- option to log to file (new keys in configuration.yaml)
+- issue [#128](https://github.com/helgeerbe/picframe/issues/128): image display stats in db
 
 ## 2021.05.05
 
