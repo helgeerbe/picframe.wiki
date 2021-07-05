@@ -44,6 +44,10 @@ inner_mat_border | 40 | Minimum inner mat border in pixels (for styles that use 
 outer_mat_use_texture | True | True uses a texture for the outer mat. False creates a solid-color outer mat.
 inner_mat_use_texture | False | True uses a texture for the inner mat. False creates a solid-color inner mat.
 mat_resource_folder | "~/picframe_data/data/mat" | Folder containing mat image files
+show_clock | False | True shows clock overlay. False does not show clock overlay
+clock_justify | "R" | clock justification L, C, or R
+clock_text_sz | 120 | clock character size
+clock_format | "%I:%M" | strftime format for clock string
 
 ### Model
 
