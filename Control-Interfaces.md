@@ -17,6 +17,7 @@ There are two styles of topic depending on how communication is being used by ho
 12.  all text off: ```homeassistant/switch/picframe_text_off/set```, ```ON``` # yes that is confusing!
 13.  text refresh: ```homeassistant/switch/picframe_text_refresh/set```, ```ON```
 14.  delete: ```homeassistant/switch/picframe_delete/set```, ```ON```
+15.  clock on/off: ```homeassistant/switch/picframe_clock/set```, ```ON,OFF```
 
 values:
 1.  directory: ```picframe/directory```, ```string matching directory name```
