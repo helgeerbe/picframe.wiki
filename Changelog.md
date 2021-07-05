@@ -1,9 +1,32 @@
+- [2021.07.05](#20210705)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
+
+## 2021.07.05
+
+**changes in configuration.yaml run `picframe -i`**
+
+### new features
+
+- clock overlay (still work in progress)
+  - including mqtt switch to turn clock on/off
+  - auto discovery of switch in home assistant
+  - new parameters in `configuration.yaml`
+  - ````YAML
+    show_clock: False                       # default=False, True shows clock overlay. False does not show clock overlay
+    clock_justify: "R"                      # default="R", clock justification L, C, or R
+    clock_text_sz: 120                      # default=120, clock character size
+    clock_format: "%I:%M"                   # default="%I:%M", strftime format for clock string
+    ````
+
+### fixes
+
+- issue [#131](https://github.com/helgeerbe/picframe/issues/131) update of pi3d dependency to version >= 2.46
+- issue [#135](https://github.com/helgeerbe/picframe/issues/135) , Typo in GPS code
 
 ## 2021.06.26
 
