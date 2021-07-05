@@ -71,6 +71,7 @@ key_list | `[['tourism','amenity','isolated_dwelling'], ['suburb','village'], ['
 db_file | '~/picframe_data/data/pictureframe.db3' | database used by **PictureFrame**
 portrait_pairs | False | True to display portrait oriented images in pairs. False to display portrait oriented images singly.
 log_level | 'WARNING' | could be 'DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'
+log_file | "" | for debugging set this to the path to a file. NB logging messages will appended indefinitely so don't forget this. You will need to tidy it up later
 use_kbd | False | just for debug or console start. Crashing when started with systemd
 
 ### MQTT
