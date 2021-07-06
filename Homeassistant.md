@@ -22,6 +22,7 @@
 - [Configuration.yaml](#configurationyaml)
 - [Download](#download)
   - [Changelog](#changelog)
+    - [2021.07.06](#20210706)
     - [2021.06.07](#20210607)
 
 ## Overview
@@ -189,6 +190,11 @@ Copy the sniplet to the appropriate section in your `configuration.yaml`
 Download the required yaml files [homeassistant.zip](files/homeassistant.zip)
 
 ### Changelog
+
+#### 2021.07.06
+
+- fix #127 Directory listing in HA drop-down menu is not alphabetized
+- Adding clock switch in overlay card
 
 #### 2021.06.07 
 
