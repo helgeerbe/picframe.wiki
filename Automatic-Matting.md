@@ -1,4 +1,4 @@
-When active, the automatic matting system will dynamically generate digital mats for your images as they are displayed (the image files themselves are not modified in any way). Each auto-generated mat will always exactly fit the display area of your frame. The contained image(s) are then scaled down to fit inside the generated mat. See the end of this page for visual examples of the various matting styles.
+When active, the automatic matting system will dynamically generate digital mats for your images as they are displayed (the image files themselves are not modified in any way). Each auto-generated mat will always exactly fit the display area of your frame. The contained image(s) are then scaled to fit inside the generated mat. See the end of this page for visual examples of the various matting styles.
 
 ## Activating the matting system
 
