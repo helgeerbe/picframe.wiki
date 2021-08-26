@@ -14,6 +14,7 @@
   - [Settings Card](#settings-card)
 - [Automation.yaml](#automationyaml)
 - [Configuration.yaml](#configurationyaml)
+- [Upgrade from previous picframe version <= 2021.7.5](#upgrade-from-previous-picframe-version--202175)
   - [Changelog](#changelog)
     - [dev branch](#dev-branch)
 
@@ -21,7 +22,7 @@
 
 The image below shows the full integration of **PictureFrame** into Home Assistant. A user friendly 'step-by-step' instruction will be published on Wolfgang's blog [www.thedigitalpictureframe.com](https://www.thedigitalpictureframe.com/) as soon this **PictureFrame** version is released.
 
-Here we will only provide provide a rough 'How-To' for experienced Home Assistant users.
+Here we will only provide provide a rough 'How-To' for experienced Home Assistant users. Follow the instruction if you [Upgrade from previous picframe version <= 2021.7.5](#upgrade-from-previous-picframe-version--202175).
 
 [[/images/homeassistant/hass_overview_blue.png | Overview Home Assistant integration of picframe]]
 
@@ -107,7 +108,7 @@ cards:
          {{ state_attr("sensor.picframe_image", "IPTC Caption/Abstract") }}
       {% endif %}
 
-      ![Image](https://picframe.erbehome.de:9000/{{
+      ![Image](http://myhost:9000/{{
       states('sensor.picframe_image') | urlencode }})
 
       {% if state_attr("sensor.picframe_image", "location") != None %}
@@ -308,6 +309,29 @@ sensor:
 The time format could be found here: [docs.python.org datetime](https://docs.python.org/3.8/library/datetime.html#strftime-and-strptime-behavior)
 
 Copy the sniplet to the appropriate section in your `configuration.yaml`
+
+## Upgrade from previous picframe version <= 2021.7.5
+
+You have to uninstall the old integration.
+
+1. Open mqtt integration and delete picframe device.
+2. Delete all picframe automations
+3. Delete all helpers **except** 
+  - input_text.picframe_tags
+  - input_text.picframe_location
+  - input_text.picframe_date_to
+  - input_text.picframe_date_from
+
+To setup the new integration:
+
+1. run picframe
+2. wait for a pic change (this will send proper values to the ui elements) or press next image
+3. Open ui cards and and replace the old (now) unreferenced elements with the newly created elements
+4. press [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgist.github.com%2Fhelgeerbe%2F78f66ecf1f5206ce50ef9599892f202a) to import new blueprint.
+5. Click on 'Create new automation' link. 
+6. change date format to the format used in your date_to/date_from input_text helpers (has to be the same date format) 
+  [[/images/homeassistant/hass_blueprint.png | picframe's automation blueprint]]
+7. That's it. Have fun.
 
 ### Changelog
 
