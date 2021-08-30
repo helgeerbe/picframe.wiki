@@ -6,7 +6,7 @@
 * [Control Interfaces](https://github.com/helgeerbe/picframe/wiki/Control%20Interfaces)
 * [Effects & Styles](https://github.com/helgeerbe/picframe/wiki/Effects%20%26%20Styles)
 * [Automatic Matting](https://github.com/helgeerbe/picframe/wiki/Automatic-Matting)
-* [Homeassistant Integration](https://github.com/helgeerbe/picframe/wiki/Homeassistant_Blueprint)
+* [Homeassistant Integration](https://github.com/helgeerbe/picframe/wiki/Homeassistant)
 * [Changelog](https://github.com/helgeerbe/picframe/wiki/Changelog)
 * [FAQ : User](https://github.com/helgeerbe/picframe/wiki/FAQ%20:%20User)
 * [FAQ : Developer](https://github.com/helgeerbe/picframe/wiki/FAQ%20:%20Developer)
