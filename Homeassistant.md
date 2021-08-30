@@ -27,6 +27,8 @@
 
 ## Overview
 
+This page is retired and descibes home assistant integration for older picframe (<= 2021.07.05) versions. 
+
 The image below shows the full integration of **PictureFrame** into Home Assistant. A user friendly 'step-by-step' instruction is published on Wolfgang's blog [www.thedigitalpictureframe.com](https://www.thedigitalpictureframe.com/).
 
 Here we will only provide the required files for [download](#download) and provide a rough 'How-To' for experienced Home Assistant users.

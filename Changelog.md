@@ -1,10 +1,27 @@
+- [2021.08.30](#20210830)
 - [2021.07.05](#20210705)
+  - [new features](#new-features)
+  - [fixes](#fixes)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
+
+## 2021.08.30
+
+** This will break the old home assistant integration (picframe <= 2021.07.05). I described how to setup home assistant integration or upgrade the integration in the [wiki](https://github.com/helgeerbe/picframe/wiki/Homeassistant_Blueprint)
+
+Changes:
+- update noto fonts to latest version (and License)
+- #119
+- #139 
+- #144 
+- #148
+  - this will break the old home assistant integration 
+- #153  
+- bump pi3d to v2.47
 
 ## 2021.07.05
 
