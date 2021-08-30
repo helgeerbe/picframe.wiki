@@ -11,7 +11,7 @@
 
 ## 2021.08.30
 
-** This will break the old home assistant integration (picframe <= 2021.07.05). I described how to setup home assistant integration or upgrade the integration in the [wiki](https://github.com/helgeerbe/picframe/wiki/Homeassistant_Blueprint)
+** This will break the old home assistant integration (picframe <= 2021.07.05). I described how to setup home assistant integration or upgrade the integration in the [wiki](https://github.com/helgeerbe/picframe/wiki/Homeassistant)
 
 Changes:
 - update noto fonts to latest version (and License)
