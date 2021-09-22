@@ -1,7 +1,10 @@
-- [2021.08.30](#20210830)
-- [2021.07.05](#20210705)
+- [2021.09.22](#20210922)
   - [new features](#new-features)
   - [fixes](#fixes)
+- [2021.08.30](#20210830)
+- [2021.07.05](#20210705)
+  - [new features](#new-features-1)
+  - [fixes](#fixes-1)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
@@ -9,6 +12,25 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2021.09.22
+
+**changes in configuration.yaml run `picframe -i`**
+
+### new features
+
+- Make it configurable, that picframe follows symbolic links as mentioned in issue [#166](https://github.com/helgeerbe/picframe/issues/166)
+  - new parameters in `configuration.yaml`
+  - ````YAML
+    model:
+    ...
+    follow_links: False   # default=False, By default, picframe will not walk down into symbolic links that resolve to directories. Set follow_links to True to visit directories pointed to by symlinks, on systems that support them.
+    ````
+- make Exif Tag search more flexible
+  - search in Exif and Image groups for tags
+### fixes
+
+- issue [#167](https://github.com/helgeerbe/picframe/issues/167) picframe does not survive short break in image availability
+- issue [#164](https://github.com/helgeerbe/picframe/issues/164) HEIC Images and Make tag
 ## 2021.08.30
 
 ** This will break the old home assistant integration (picframe <= 2021.07.05). I described how to setup home assistant integration or upgrade the integration in the [wiki](https://github.com/helgeerbe/picframe/wiki/Homeassistant)
