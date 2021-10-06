@@ -1,10 +1,12 @@
+- [2021.10.06](#20211006)
+  - [fixes](#fixes)
 - [2021.09.22](#20210922)
   - [new features](#new-features)
-  - [fixes](#fixes)
+  - [fixes](#fixes-1)
 - [2021.08.30](#20210830)
 - [2021.07.05](#20210705)
   - [new features](#new-features-1)
-  - [fixes](#fixes-1)
+  - [fixes](#fixes-2)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
@@ -12,6 +14,14 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2021.10.06
+
+### fixes
+
+- issue [#176](https://github.com/helgeerbe/picframe/issues/176) mqtt directory list shows sym links, even if follow_links=false
+- issue [#175](https://github.com/helgeerbe/picframe/issues/175) Syntax error in os.walk
+  - Changing directory via mqtt / home assistant was broken
+- Avoid permanent mqtt subscription to directory topic
 ## 2021.09.22
 
 **changes in configuration.yaml run `picframe -i`**
