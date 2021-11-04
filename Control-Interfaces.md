@@ -29,3 +29,4 @@ values:
 7. location_filter: ```picframe/location_filter```, ```string matching any part of geolocation description```
 8. tags_filter: ```picframe/tags_filter```, ```string matching tags```
 9. stop: ```picframe/stop```, message not used - just stops
+10. matting_images: ```picframe/matting_images```, ```float 0.0 to 1.0,  0 if matting is activated (true) and 1 if it is deactivated (false). Any value in between is used as value for mat_image_to```
