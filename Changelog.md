@@ -27,6 +27,7 @@
 ### fixes
 
 - Overlapping and cut-off overlay text #181
+- update dependency rqmnt for pi3d to 2.49
 
 ## 2021.10.06
 
