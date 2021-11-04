@@ -1,18 +1,32 @@
-- [2021.10.06](#20211006)
-  - [fixes](#fixes)
-- [2021.09.22](#20210922)
+- [2021.11.04](#20211104)
   - [new features](#new-features)
+  - [fixes](#fixes)
+- [2021.10.06](#20211006)
   - [fixes](#fixes-1)
-- [2021.08.30](#20210830)
-- [2021.07.05](#20210705)
+- [2021.09.22](#20210922)
   - [new features](#new-features-1)
   - [fixes](#fixes-2)
+- [2021.08.30](#20210830)
+- [2021.07.05](#20210705)
+  - [new features](#new-features-2)
+  - [fixes](#fixes-3)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
+
+
+## 2021.11.04
+
+### new features
+
+- @boomesito contributed: Remote control matting on/off #83
+
+### fixes
+
+- Overlapping and cut-off overlay text #181
 
 ## 2021.10.06
 
@@ -22,6 +36,7 @@
 - issue [#175](https://github.com/helgeerbe/picframe/issues/175) Syntax error in os.walk
   - Changing directory via mqtt / home assistant was broken
 - Avoid permanent mqtt subscription to directory topic
+  
 ## 2021.09.22
 
 **changes in configuration.yaml run `picframe -i`**
