@@ -22,11 +22,11 @@
 
 ### new features
 
-- @boomesito contributed: Remote control matting on/off #83
+- @boomesito contributed: Remote control matting on/off [#83](https://github.com/helgeerbe/picframe/issues/83)
 
 ### fixes
 
-- Overlapping and cut-off overlay text #181
+- Overlapping and cut-off overlay text [#181](https://github.com/helgeerbe/picframe/issues/181)
 - update dependency rqmnt for pi3d to 2.49
 
 ## 2021.10.06
