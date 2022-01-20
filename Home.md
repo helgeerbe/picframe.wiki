@@ -1,7 +1,5 @@
 ## PictureFrame powered by pi3d
 
-[[/images/Picframe_Logo.png | picframe logo]]
-
 - [PictureFrame powered by pi3d](#pictureframe-powered-by-pi3d)
 - [What Is PictureFrame?](#what-is-pictureframe)
 - [History of PictureFrame](#history-of-pictureframe)
@@ -28,7 +26,9 @@ When I started 2019 my DIY project building a raspberry powered digital picture 
 - Viewer
   - blend effects
   - auto mat generation
-  - overlays (title, location, date, ...)
+  - photo metadata overlays (title, location, date, ...)
+  - live clock
+  - automatic pairing of portrait images
   - keyboard, mouse and touch screen support
 - Filter by
   - IPTC tags
@@ -37,10 +37,11 @@ When I started 2019 my DIY project building a raspberry powered digital picture 
   - date
 - Remote Control
   - control interface for mqtt, http(s)
-  - turn on/off display
+  - tun on/of display
   - next/prev/pause image
   - shuffle play
-  - toggle overlays
+  - toggle metadata overlays
+  - toggle clock visibility
   - retrieve image meta info (exif, IPTC)
 
 ## Documentation
