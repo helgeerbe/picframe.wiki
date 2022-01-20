@@ -29,8 +29,7 @@ show_text_tm | 20.0 | time (seconds) to show any defined text overlay informatio
 show_text_sz | 40 | text character size
 show_text | "title caption name date folder location" | The content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
 text_justify | "L" | text justification "L", "C" or "R"
-text_bkg_hgt| 0.25 |                      # default=0.25 (0.0-1.0), percentage of screen height for text background texture, 0 means no background texture
-  
+text_bkg_hgt| 0.25 | (0.0-1.0), percentage of screen height for text background texture, 0 means no background texture
 fit | False | shrink to fit screen (i.e. don't crop)
 kenburns | False | Ken Burns motion effect. If True, will set fit->False and blur_edges->False
 display_x | 0 | pixel offset from left of screen (can be negative)
