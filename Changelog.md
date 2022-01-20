@@ -1,6 +1,6 @@
 - [2022.01.20](#20220120)
   - [new features](#new-features)
-- [beaking chages](#beaking-chages)
+  - [breaking changes](#breaking-changes)
   - [fixes](#fixes)
 - [2021.11.04](#20211104)
   - [new features](#new-features-1)
@@ -45,10 +45,10 @@
     ````
 
 
-## beaking chages
+### breaking changes
 
 - "use_kbd" is retired use "peripherals" configuration instead
-- 
+
 ### fixes
 
 - issue [#203](https://github.com/helgeerbe/picframe/issues/203) Text fade-in is not smooth anymore 
@@ -56,6 +56,7 @@
 - issue [#182](https://github.com/helgeerbe/picframe/issues/182) Memory issue PIL >= 8.3.0
   - Will fix #182 on new install, as a workaround upgrade Pillow manually to release 9.0.0 or later
 - Home Assistant: changing brightness, matting_images will show next image. So state attributes will be refreshed correctly
+
 ## 2021.11.04
 
 ### new features
