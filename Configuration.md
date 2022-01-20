@@ -3,7 +3,7 @@
   - [Model](#model)
   - [MQTT](#mqtt)
   - [HTTP](#http)
-  - [peripherals](#peripherals)
+  - [Peripherals](#peripherals)
 
 ## configuration.yaml
 
@@ -74,7 +74,7 @@ db_file | '~/picframe_data/data/pictureframe.db3' | database used by **PictureFr
 portrait_pairs | False | True to display portrait oriented images in pairs. False to display portrait oriented images singly.
 log_level | 'WARNING' | could be 'DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'
 log_file | "" | for debugging set this to the path to a file. NB logging messages will appended indefinitely so don't forget this. You will need to tidy it up later
-use_kbd | False | just for debug or console start. Crashing when started with systemd
+~~use_kbd~~ | False | Retired with release 2022.01.20. Use peripherals.
 
 ### MQTT
 
@@ -100,7 +100,7 @@ use_ssl | False |
 keyfile | "path/to/key.pem" | private-key
 certfile | "path/to/cert.pem" | server certificate
 
-### peripherals
+### Peripherals
 
 Additional info could be found in the wiki under [peripherals](https://github.com/helgeerbe/picframe/wiki/Peripherals).
 
