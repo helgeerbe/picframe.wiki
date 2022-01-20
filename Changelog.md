@@ -1,15 +1,19 @@
-- [2021.11.04](#20211104)
+- [2022.01.20](#20220120)
   - [new features](#new-features)
+- [beaking chages](#beaking-chages)
   - [fixes](#fixes)
-- [2021.10.06](#20211006)
-  - [fixes](#fixes-1)
-- [2021.09.22](#20210922)
+- [2021.11.04](#20211104)
   - [new features](#new-features-1)
+  - [fixes](#fixes-1)
+- [2021.10.06](#20211006)
   - [fixes](#fixes-2)
-- [2021.08.30](#20210830)
-- [2021.07.05](#20210705)
+- [2021.09.22](#20210922)
   - [new features](#new-features-2)
   - [fixes](#fixes-3)
+- [2021.08.30](#20210830)
+- [2021.07.05](#20210705)
+  - [new features](#new-features-3)
+  - [fixes](#fixes-4)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
@@ -17,7 +21,41 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2022.01.20
 
+**changes in configuration.yaml run `picframe -i`**
+
+### new features
+
+- While building the image cache, ignore hidden folders (folders starting with .)
+- Add touch and mouse control
+- Add new "text_bkg_hgt" config value to control the
+  text scrim height as a percentage of screen height.
+  (0 < text_bkg_hgt <= 1, default = 0.25)
+- issue [#185](https://github.com/helgeerbe/picframe/issues/185) Allow hiding of the text background
+  - Add new "text_bkg_hgt" config value to control the
+  text scrim height as a percentage of screen height.
+  - 0 <= text_bkg_hgt <= 1, default = 0.25
+  - When set to 0, the background is not rendered.
+- Open picframe webui directly from Home Assistant setting "device config url"
+  - ````YAML
+    mqtt:
+    ...
+    device_url: ""  # if use_http==True, set url to picframe config page. Must be a valid url, or "" otherwise home assistant runs in an error.
+    ````
+
+
+## beaking chages
+
+- "use_kbd" is retired use "peripherals" configuration instead
+- 
+### fixes
+
+- issue [#203](https://github.com/helgeerbe/picframe/issues/203) Text fade-in is not smooth anymore 
+- issue [#47](https://github.com/helgeerbe/picframe/issues/47) Stopping picframe with CTRL C doesn't always work
+- issue [#182](https://github.com/helgeerbe/picframe/issues/182) Memory issue PIL >= 8.3.0
+  - Will fix #182 on new install, as a workaround upgrade Pillow manually to release 9.0.0 or later
+- Home Assistant: changing brightness, matting_images will show next image. So state attributes will be refreshed correctly
 ## 2021.11.04
 
 ### new features

@@ -3,6 +3,7 @@
   - [Model](#model)
   - [MQTT](#mqtt)
   - [HTTP](#http)
+  - [peripherals](#peripherals)
 
 ## configuration.yaml
 
@@ -28,6 +29,8 @@ show_text_tm | 20.0 | time (seconds) to show any defined text overlay informatio
 show_text_sz | 40 | text character size
 show_text | "title caption name date folder location" | The content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
 text_justify | "L" | text justification "L", "C" or "R"
+text_bkg_hgt| 0.25 |                      # default=0.25 (0.0-1.0), percentage of screen height for text background texture, 0 means no background texture
+  
 fit | False | shrink to fit screen (i.e. don't crop)
 kenburns | False | Ken Burns motion effect. If True, will set fit->False and blur_edges->False
 display_x | 0 | pixel offset from left of screen (can be negative)
@@ -85,6 +88,7 @@ login | "name" | your mqtt user
 password | "your_password" | password for mqtt user
 tls | "/path/to/your/ca.crt" | filename including path to your ca.crt. If not used, must be set to "" !!!!
 device_id | 'picframe' | Unique id of device. Change if there is more than one **PictureFrame**
+device_url |  "" | if use_http==True, set url to picframe config page. Must be a valid url, or "" otherwise home assistant runs in an error.
 
 ### HTTP
 
@@ -96,3 +100,32 @@ port | 9000 | port used to serve pages by http server < 1024 requires root which
 use_ssl | False |
 keyfile | "path/to/key.pem" | private-key
 certfile | "path/to/cert.pem" | server certificate
+
+### peripherals
+
+Additional info could be found in the wiki under [peripherals](https://github.com/helgeerbe/picframe/wiki/Peripherals).
+
+Parameter | Default Value | Description
+--- | --- | ---
+input_type | null  | default=null, valid options: {null, "keyboard", "touch", "mouse"}
+buttons | |
+pause|   | pause/unpause the show
+enable| True  | default=True
+label| "Pause"                      | default="Pause"
+shortcut| " "                       | default=" "
+display_off |                          | turn off the display (when off, any input from selected peripheral will turn it back on)
+enable| True                        | default=True
+label| "Display off"                | default="Display off"
+shortcut| "o"                       | default="o"
+location|                             | shows or hides location information
+enable| False                       | default=False
+label| "Location"                   | default="Location"
+shortcut| "l"                       | default="l"
+exit|                                 | exit PictureFrame
+enable| False                       | default=False
+label| "Exit"                       | default="Exit"
+shortcut| "e"                       | default="e"
+power_down|                           | power down the device, uses sudo
+enable| False                       | default=False
+label| "Power down"                 | default="Power down"
+shortcut| "p"                       | default="p"
