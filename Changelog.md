@@ -1,3 +1,5 @@
+- [2022.01.20.post1](#20220120post1)
+  - [fixex](#fixex)
 - [2022.01.20](#20220120)
   - [new features](#new-features)
   - [breaking changes](#breaking-changes)
@@ -21,6 +23,11 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2022.01.20.post1
+
+### fixex
+
+- fix readme
 ## 2022.01.20
 
 **changes in configuration.yaml run `picframe -i`**
