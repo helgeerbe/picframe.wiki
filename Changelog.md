@@ -1,5 +1,5 @@
 - [2022.01.20.post1](#20220120post1)
-  - [fixex](#fixex)
+  - [fixex](#fixes)
 - [2022.01.20](#20220120)
   - [new features](#new-features)
   - [breaking changes](#breaking-changes)
@@ -25,7 +25,7 @@
 
 ## 2022.01.20.post1
 
-### fixex
+### fixes
 
 - fix readme
 ## 2022.01.20
