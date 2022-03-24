@@ -1,21 +1,24 @@
-- [2022.01.20.post1](#20220120post1)
+- [2022.03.24](#20220324)
   - [fixes](#fixes)
-- [2022.01.20](#20220120)
   - [new features](#new-features)
-  - [breaking changes](#breaking-changes)
-  - [fixes](#fixes)
-- [2021.11.04](#20211104)
-  - [new features](#new-features-1)
+- [2022.01.20.post1](#20220120post1)
   - [fixes](#fixes-1)
-- [2021.10.06](#20211006)
+- [2022.01.20](#20220120)
+  - [new features](#new-features-1)
+  - [breaking changes](#breaking-changes)
   - [fixes](#fixes-2)
-- [2021.09.22](#20210922)
+- [2021.11.04](#20211104)
   - [new features](#new-features-2)
   - [fixes](#fixes-3)
+- [2021.10.06](#20211006)
+  - [fixes](#fixes-4)
+- [2021.09.22](#20210922)
+  - [new features](#new-features-3)
+  - [fixes](#fixes-5)
 - [2021.08.30](#20210830)
 - [2021.07.05](#20210705)
-  - [new features](#new-features-3)
-  - [fixes](#fixes-4)
+  - [new features](#new-features-4)
+  - [fixes](#fixes-6)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
@@ -23,6 +26,17 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2022.03.24
+
+### fixes
+- Image meta info not found, when updating cache and new images 
+not completely written to folder. [#234](https://github.com/helgeerbe/picframe/issues/234)
+- Adding HEIC images while frame is running issue [#198](https://github.com/helgeerbe/picframe/issues/198)
+- Scan for meta data changes?  [#96](https://github.com/helgeerbe/picframe/issues/96)
+
+### new features
+- FR: Stop slideshow while screen is off [#251](https://github.com/helgeerbe/picframe/issues/151)
+  
 ## 2022.01.20.post1
 
 ### fixes
