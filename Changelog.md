@@ -35,7 +35,7 @@ not completely written to folder. [#234](https://github.com/helgeerbe/picframe/i
 - Scan for meta data changes?  [#96](https://github.com/helgeerbe/picframe/issues/96)
 
 ### new features
-- FR: Stop slideshow while screen is off [#251](https://github.com/helgeerbe/picframe/issues/151)
+- FR: Stop slideshow while screen is off [#251](https://github.com/helgeerbe/picframe/issues/251)
   
 ## 2022.01.20.post1
 
