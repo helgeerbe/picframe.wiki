@@ -1,24 +1,26 @@
-- [2022.03.24](#20220324)
+- [2022.04.19](#20220419)
   - [fixes](#fixes)
+- [2022.03.24](#20220324)
+  - [fixes](#fixes-1)
   - [new features](#new-features)
 - [2022.01.20.post1](#20220120post1)
-  - [fixes](#fixes-1)
+  - [fixes](#fixes-2)
 - [2022.01.20](#20220120)
   - [new features](#new-features-1)
   - [breaking changes](#breaking-changes)
-  - [fixes](#fixes-2)
+  - [fixes](#fixes-3)
 - [2021.11.04](#20211104)
   - [new features](#new-features-2)
-  - [fixes](#fixes-3)
-- [2021.10.06](#20211006)
   - [fixes](#fixes-4)
+- [2021.10.06](#20211006)
+  - [fixes](#fixes-5)
 - [2021.09.22](#20210922)
   - [new features](#new-features-3)
-  - [fixes](#fixes-5)
+  - [fixes](#fixes-6)
 - [2021.08.30](#20210830)
 - [2021.07.05](#20210705)
   - [new features](#new-features-4)
-  - [fixes](#fixes-6)
+  - [fixes](#fixes-7)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
@@ -26,6 +28,10 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2022.04.19
+
+### fixes
+- Picframe stalls due to missing images [#261](https://github.com/helgeerbe/picframe/issues/261)
 ## 2022.03.24
 
 ### fixes
