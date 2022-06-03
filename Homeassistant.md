@@ -118,19 +118,19 @@ cards:
       {%- endif %}
   - type: glance
     entities:
-      - entity: switch.picframe_back
+      - entity: button.picframe_back
         tap_action:
           action: toggle
       - entity: switch.picframe_paused
         tap_action:
           action: toggle
-      - entity: switch.picframe_next
+      - entity: button.picframe_next
         tap_action:
           action: toggle
       - entity: switch.picframe_shuffle
         tap_action:
           action: toggle
-      - entity: switch.picframe_delete
+      - entity: button.picframe_delete
         tap_action:
           action: toggle
     show_name: false
