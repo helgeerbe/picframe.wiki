@@ -1,32 +1,67 @@
-- [2022.04.19](#20220419)
+- [2022.06.03](#20220603)
   - [fixes](#fixes)
-- [2022.03.24](#20220324)
-  - [fixes](#fixes-1)
-  - [new features](#new-features)
-- [2022.01.20.post1](#20220120post1)
-  - [fixes](#fixes-2)
-- [2022.01.20](#20220120)
-  - [new features](#new-features-1)
   - [breaking changes](#breaking-changes)
+  - [new features](#new-features)
+  - [New Contributors](#new-contributors)
+- [2022.04.19](#20220419)
+  - [fixes](#fixes-1)
+- [2022.03.24](#20220324)
+  - [fixes](#fixes-2)
+  - [new features](#new-features-1)
+- [2022.01.20.post1](#20220120post1)
   - [fixes](#fixes-3)
-- [2021.11.04](#20211104)
+- [2022.01.20](#20220120)
   - [new features](#new-features-2)
+  - [breaking changes](#breaking-changes-1)
   - [fixes](#fixes-4)
-- [2021.10.06](#20211006)
-  - [fixes](#fixes-5)
-- [2021.09.22](#20210922)
+- [2021.11.04](#20211104)
   - [new features](#new-features-3)
+  - [fixes](#fixes-5)
+- [2021.10.06](#20211006)
   - [fixes](#fixes-6)
-- [2021.08.30](#20210830)
-- [2021.07.05](#20210705)
+- [2021.09.22](#20210922)
   - [new features](#new-features-4)
   - [fixes](#fixes-7)
+- [2021.08.30](#20210830)
+- [2021.07.05](#20210705)
+  - [new features](#new-features-5)
+  - [fixes](#fixes-8)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
 - [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
+
+## 2022.06.03
+
+**changes in configuration.yaml run `picframe -i`**
+
+### fixes
+
+* issue [#258](https://github.com/helgeerbe/picframe/issues/258) Crash when no contact to mqtt broker
+
+
+### breaking changes
+
+* mqtt notify improvements by @helgeerbe in https://github.com/helgeerbe/picframe/pull/267
+  * update brightness without changing current image
+  * back, next and delete are buttons in Home Assistant now
+    * therefore picframe listens on "homeasistant/button/.." topic now for those events
+* Home Assistant
+  * **This will break home assistant integration. Delete picframe device to autodiscover picframe again**
+  * in image card change the following entities:
+    * switch.picframe_back -> button.picframe_back
+    * switch.picframe_next -> button.picframe_next
+    * switch.picframe_delete -> button.picframe_delete
+### new features
+
+* Introduce geo_suppress_list to omit strings from location text by @simontrimmer in https://github.com/helgeerbe/picframe/pull/266
+* Add opacity option to text and clock by @simontrimmer in https://github.com/helgeerbe/picframe/pull/263
+* deleting an image will show next images
+
+### New Contributors
+* @simontrimmer made their first contribution in https://github.com/helgeerbe/picframe/pull/266
 
 ## 2022.04.19
 
