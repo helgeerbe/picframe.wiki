@@ -6,8 +6,8 @@ There are two styles of topic depending on how communication is being used by ho
 1. display on/off: ```homeassistant/switch/picframe_display/set```, ```ON,OFF```
 2. paused on/off: ```homeassistant/switch/picframe_paused/set```, ```ON,OFF```
 3. shuffle on/off: ```homeassistant/switch/picframe_shuffle/set```, ```ON,OFF```
-4.  back: ```homeassistant/switch/picframe_back/set```, ```ON```
-5.  next: ```homeassistant/switch/picframe_next/set```, ```ON```
+4.  back: ```homeassistant/button/picframe_back/set```, ```ON```
+5.  next: ```homeassistant/button/picframe_next/set```, ```ON```
 6.  name text on/off: ```homeassistant/switch/picframe_name_toggle/set```, ```ON,OFF```
 7.  date text on/off: ```homeassistant/switch/picframe_date_toggle/set```, ```ON,OFF```
 8.  location text on/off: ```homeassistant/switch/picframe_location_toggle/set```, ```ON,OFF```
@@ -16,7 +16,7 @@ There are two styles of topic depending on how communication is being used by ho
 11.  caption text on/off: ```homeassistant/switch/picframe_caption_toggle/set```, ```ON,OFF```
 12.  all text off: ```homeassistant/switch/picframe_text_off/set```, ```ON``` # yes that is confusing!
 13.  text refresh: ```homeassistant/switch/picframe_text_refresh/set```, ```ON```
-14.  delete: ```homeassistant/switch/picframe_delete/set```, ```ON```
+14.  delete: ```homeassistant/button/picframe_delete/set```, ```ON```
 15.  clock on/off: ```homeassistant/switch/picframe_clock/set```, ```ON,OFF```
 
 values:

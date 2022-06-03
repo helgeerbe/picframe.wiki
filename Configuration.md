@@ -30,6 +30,7 @@ show_text_sz | 40 | text character size
 show_text | "title caption name date folder location" | The content of the text overlay (if any). Can include any combination of: "title", "caption", "name", "date", "location", "folder"
 text_justify | "L" | text justification "L", "C" or "R"
 text_bkg_hgt| 0.25 | (0.0-1.0), percentage of screen height for text background texture, 0 means no background texture
+text_opacity | 1.0 |  (0.0-1.0), alpha value of text overlay
 fit | False | shrink to fit screen (i.e. don't crop)
 kenburns | False | Ken Burns motion effect. If True, will set fit->False and blur_edges->False
 display_x | 0 | pixel offset from left of screen (can be negative)
@@ -50,6 +51,10 @@ show_clock | False | True shows clock overlay. False does not show clock overlay
 clock_justify | "R" | clock justification L, C, or R
 clock_text_sz | 120 | clock character size
 clock_format | "%I:%M" | strftime format for clock string
+clock_opacity | 1.0 |  (0.0-1.0), alpha value of clock overlay
+menu_text_sz | 40 | menu character size
+menu_autohide_tm | 10.0 | time in seconds to show menu before auto hiding (0 disables auto hiding)
+geo_suppress_list | [] | substrings to remove from the location text
 
 ### Model
 
