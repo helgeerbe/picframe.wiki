@@ -1,7 +1,7 @@
 - [2022.12.04](#20221204)
+  - [new features](#new-features)
 - [2022.06.03](#20220603)
   - [fixes](#fixes)
-  - [new features](#new-features)
   - [breaking changes](#breaking-changes)
   - [new features](#new-features-1)
   - [New Contributors](#new-contributors)
@@ -37,14 +37,8 @@
 
 ## 2022.12.04
 
-**changes in configuration.yaml run `picframe -i`**
-## 2022.06.03
 
 **changes in configuration.yaml run `picframe -i`**
-
-### fixes
-
-* issue [#258](https://github.com/helgeerbe/picframe/issues/258) Crash when no contact to mqtt broker
 
 ### new features
 
@@ -56,6 +50,15 @@
 * new config item power_display for display on/off
   * 0 = vcgencmd (raspberry only prior bulleseye)
   * 1 = xset (standard linux way under X)
+
+## 2022.06.03
+
+**changes in configuration.yaml run `picframe -i`**
+
+### fixes
+
+* issue [#258](https://github.com/helgeerbe/picframe/issues/258) Crash when no contact to mqtt broker
+
 
 ### breaking changes
 
