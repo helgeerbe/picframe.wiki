@@ -1,38 +1,43 @@
+- [2022.12.04](#20221204)
 - [2022.06.03](#20220603)
   - [fixes](#fixes)
-  - [breaking changes](#breaking-changes)
   - [new features](#new-features)
+  - [breaking changes](#breaking-changes)
+  - [new features](#new-features-1)
   - [New Contributors](#new-contributors)
 - [2022.04.19](#20220419)
   - [fixes](#fixes-1)
 - [2022.03.24](#20220324)
   - [fixes](#fixes-2)
-  - [new features](#new-features-1)
+  - [new features](#new-features-2)
 - [2022.01.20.post1](#20220120post1)
   - [fixes](#fixes-3)
 - [2022.01.20](#20220120)
-  - [new features](#new-features-2)
+  - [new features](#new-features-3)
   - [breaking changes](#breaking-changes-1)
   - [fixes](#fixes-4)
 - [2021.11.04](#20211104)
-  - [new features](#new-features-3)
+  - [new features](#new-features-4)
   - [fixes](#fixes-5)
 - [2021.10.06](#20211006)
   - [fixes](#fixes-6)
 - [2021.09.22](#20210922)
-  - [new features](#new-features-4)
+  - [new features](#new-features-5)
   - [fixes](#fixes-7)
 - [2021.08.30](#20210830)
 - [2021.07.05](#20210705)
-  - [new features](#new-features-5)
+  - [new features](#new-features-6)
   - [fixes](#fixes-8)
 - [2021.06.26](#20210626)
 - [2021.05.05](#20210505)
-- [<s>2021.05.02</s> (<span style="color:red">yanked</span>)](#s20210502s-yanked)
+- [2021.05.02 (yanked)](#20210502-yanked)
 - [2021.04.02](#20210402)
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+## 2022.12.04
+
+**changes in configuration.yaml run `picframe -i`**
 ## 2022.06.03
 
 **changes in configuration.yaml run `picframe -i`**
@@ -41,6 +46,16 @@
 
 * issue [#258](https://github.com/helgeerbe/picframe/issues/258) Crash when no contact to mqtt broker
 
+### new features
+
+* Native support of Heic images [#289](https://github.com/helgeerbe/picframe/pull/289)
+* support of XMP tags[293](https://github.com/helgeerbe/picframe/discussions/293)
+  * Keywords -> XMP subject
+  * Title -> XMP Headline (XMP Title is a valid tag. But Headline seems to be used more widely???)
+  * Description -> XMP description
+* new config item power_display for display on/off
+  * 0 = vcgencmd (raspberry only prior bulleseye)
+  * 1 = xset (standard linux way under X)
 
 ### breaking changes
 
