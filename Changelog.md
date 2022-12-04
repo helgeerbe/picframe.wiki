@@ -43,7 +43,7 @@
 ### new features
 
 * Native support of Heic images [#289](https://github.com/helgeerbe/picframe/pull/289)
-* support of XMP tags[293](https://github.com/helgeerbe/picframe/discussions/293)
+* support of XMP tags [#293](https://github.com/helgeerbe/picframe/discussions/293)
   * Keywords -> XMP subject
   * Title -> XMP Headline (XMP Title is a valid tag. But Headline seems to be used more widely???)
   * Description -> XMP description
