@@ -52,6 +52,7 @@ The following commands will download the sources and install picframe in 'editab
 ```shell
 git clone https://github.com/helgeerbe/picframe.git
 cd picframe
+python3 -m pip install -U pip
 python3 -m pip install -e .
 ```
 
