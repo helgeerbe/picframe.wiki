@@ -19,6 +19,7 @@ You just want an easy life and don't need to modify any code or get improvements
 ### For Raspberry Pi 2 and 3
 
 ```shell
+python3 -m pip install -U pip
 python3 -m pip install picframe
 ```
 If you see something like:
@@ -34,6 +35,7 @@ Unfortunately, to be able to run picframe from startup or without the desktop ru
 you have to install it as root:
 
 ```shell
+sudo python3 -m pip install -U pip
 sudo python3 -m pip install picframe
 ```
 
@@ -55,5 +57,6 @@ python3 -m pip install -e .
 
 or in the case of Raspberry Pi 4, as above, but using `sudo`
 ```shell
+sudo python3 -m pip install -U pip
 sudo python3 -m pip install -e .
 ```
