@@ -35,8 +35,20 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
-## 2022.12.04
 
+## 2022.12.13
+
+### fixes
+
+* issue [#302](https://github.com/helgeerbe/picframe/issues/302) Bug: PicFrame stops rotating pictures. No log entries
+  
+  * This was due to unvalid exif tags. Those are now handled
+
+* issue [#268](https://github.com/helgeerbe/picframe/issues/268) Sighting on dev - sqlite3.OperationalError: cannot start a transaction within a transaction
+
+  * db writes should now be thread safe
+
+## 2022.12.04
 
 **changes in configuration.yaml run `picframe -i`**
 
