@@ -1,3 +1,4 @@
+- [2022.12.15](#20221215)
 - [2022.12.13](#20221213)
   - [fixes](#fixes)
 - [2022.12.04](#20221204)
@@ -37,6 +38,12 @@
 - [2021.03.20](#20210320)
 - [2021.03.10](#20210310)
 
+
+## 2022.12.15
+
+This is just a technical release. No functional changes.
+Packaging could be done now with `python -m build` to make it future proof.
+Automatic deployment to pypi after releasing is working again.
 
 ## 2022.12.13
 
