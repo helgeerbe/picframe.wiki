@@ -107,7 +107,6 @@ Uninstall pi3d and picframe
 ````sh
 pip uninstall picframe
 pip uninstall pi3d
-pip install  pysdl2-dll
 ````
 
 Get sources from pi3d and picframe and checkout their sdl2 branches
@@ -124,6 +123,14 @@ cd picframe
 git checkout sdl2
 cd
 ````
+
+Reinstall pi3d, picframe, and sdl2
+````sh
+pip install  pysdl2-dll
+pip install file:///home/pi/dev/pi3d
+pip install file:///home/pi/dev/picframe
+````
+
 
 
 
