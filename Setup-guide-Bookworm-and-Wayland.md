@@ -36,6 +36,25 @@ Confirm that you want to delete the actual data on your sd card (yellow frame)
 
 ![image](https://github.com/helgeerbe/picframe/assets/59169507/8faf6871-a0e8-4a7f-aefd-dd04d9035fc6)
 
+Done
+
+![image](https://github.com/helgeerbe/picframe/assets/59169507/e2aef839-2f9c-4b4e-bcc0-e3177bb770f2)
+
+# Initial setup of your raspberry
+
+Remove sd card and put it into your raspberry. Power on the device.
+
+Raspberry should boot to desktop.
+
+Login via ssh to your raspberry and do an OS update:
+````sh
+ssh pi@raspberrypi
+sudo apt-get update 
+sudo apt-get full-upgrade 
+sudo reboot 
+````
+
+
 
 
 
