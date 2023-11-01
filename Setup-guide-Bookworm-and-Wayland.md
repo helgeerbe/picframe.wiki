@@ -64,6 +64,7 @@ This should show config tool
 
 ![image](https://github.com/helgeerbe/picframe/assets/59169507/bedb6607-e756-41bf-806f-570aa90fa692)
 
+- 1 System Options -> S5 Boot -> B2 Sonsole Autologin as 'pi' user
 - 2 Display Option -> D2 Screen Blanking -> Disable Screen Blanking
 - 5 Localisation Options -> L1 Locale -> de_DE.UTF-8 UTF-8 (or whatever what your country is)
 - 6 Advanced Options -> A1 Expand Filesystem and reboot
@@ -166,6 +167,7 @@ picframe &  #start picframe
 # Autostart picframe
 
 Programs that sould be autostarted by wayfire have to be configured in `~/.config/wayfire.ini`
+At the moment I don't know why this isn't working, if you boot to desktop with user 'pi' logged in. Therefor we boot to console with user 'pi' logged in and use a systemd service to start 'wayfire'. 
 
 Add an autostart section
 
@@ -178,8 +180,40 @@ The autostart section of `wayfire.ini`
 
 ````sh
 [autostart]
-picframe = bash $HOME/start_picframe.sh
+picframe = /home/pi/start_picframe.sh
 ````
+
+Create user systemd service to start picframe on boot
+
+````bash
+mkdir ~/.config/systemd/user/ -p
+nano ~/.config/systemd/user/picframe.service
+# copy text from below in editor
+````
+
+```ÌNI
+[Unit]
+Description=PictureFrame on Pi3
+
+[Service]
+ExecStart=/usr/bin/wayfire
+Restart=always
+
+[Install]
+WantedBy=default.target
+````
+
+Controlling the service
+
+You have the following options:
+
+- Enable service `systemctl --user enable picframe.service`
+- Disable service `systemctl --user disable picframe.servcie`
+- Start service `systemctl --user start picframe.service`
+- Stop service `systemctl --user stop picframe.service`
+- Stop restart `systemctl --user restart picframe.service`
+- Check logfiles `journalctl --user-unit picframe.service`
+
 
 
 
