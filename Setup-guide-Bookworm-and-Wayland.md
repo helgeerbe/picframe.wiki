@@ -87,12 +87,6 @@ source venv_picframe/bin/activate
 
 ## Install picframe
 
-Install libraries for SDL2
-
-````sh
-sudo apt install libsdl2-dev python3-sdl2
-````
-
 Install picframe
 
 ````sh
@@ -134,7 +128,7 @@ cd
 
 Install sdl2 and reinstall pi3d, picframe
 ````sh
-pip install  pysdl2-dll
+pip install  PySDL2
 pip install file:///home/pi/dev/pi3d
 pip install file:///home/pi/dev/picframe
 ````
