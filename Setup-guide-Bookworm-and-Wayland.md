@@ -167,7 +167,7 @@ picframe &  #start picframe
 # Autostart picframe
 
 Programs that sould be autostarted by wayfire have to be configured in `~/.config/wayfire.ini`
-At the moment I don't know why this isn't working, if you boot to desktop with user 'pi' logged in. Therefor we boot to console with user 'pi' logged in and use a systemd service to start 'wayfire'. 
+At the moment I don't know why this isn't working, if you boot to desktop with user 'pi' logged in. Therefore we boot to console with user 'pi' logged in and use a systemd service to start 'wayfire'. 
 
 Add an autostart section
 
@@ -224,7 +224,7 @@ You have the following options:
 - Disable service `systemctl --user disable picframe.servcie`
 - Start service `systemctl --user start picframe.service` (does not work over ssh)
 - Stop service `systemctl --user stop picframe.service`
-- Stop restart `systemctl --user restart picframe.service (does not work over ssh)`
+- Stop restart `systemctl --user restart picframe.service` (does not work over ssh)
 - Check logfiles `journalctl --user-unit picframe.service`
 
 
