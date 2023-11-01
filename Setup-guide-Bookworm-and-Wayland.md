@@ -64,13 +64,66 @@ This should show config tool
 
 ![image](https://github.com/helgeerbe/picframe/assets/59169507/bedb6607-e756-41bf-806f-570aa90fa692)
 
-2 Display Option -> D2 Screen Blanking -> Disable Screen Blanking
-5 Localisation Options -> L1 Locale -> de_DE.UTF-8 UTF-8 (or whatever what your country is)
-6 Advanced Options -> A1 Expand Filesystem and reboot
+- 2 Display Option -> D2 Screen Blanking -> Disable Screen Blanking
+- 5 Localisation Options -> L1 Locale -> de_DE.UTF-8 UTF-8 (or whatever what your country is)
+- 6 Advanced Options -> A1 Expand Filesystem and reboot
 
 When you are done, click 'Finish' and confirm that you want to reboot.
 
 ![image](https://github.com/helgeerbe/picframe/assets/59169507/cd5b57e1-a5da-4734-843c-435cfdd5586b)
+
+# Install picframe
+
+picframe will run under the user 'pi' with restricted rights. And we will setup a virtual python environment, so picframe dependencies will not interfere with other python applications that you might use as well.
+
+## Create python virtual environment and activate it
+
+````sh
+ssh pi@raspberrypi
+mkdir venv_picframe
+python -m venv /home/pi/venv_picframe
+source venv_picframe/bin/activate
+````
+
+## Install picframe
+
+````sh
+pip install picframe
+````
+
+At the end you should see something like this
+
+````sh
+Installing collected packages: paho-mqtt, IPTCInfo3, PyYAML, Pillow, numpy, defusedxml, pi3d, pi-heif, ninepatch, picframe
+Successfully installed IPTCInfo3-2.1.4 Pillow-9.5.0 PyYAML-6.0.1 defusedxml-0.7.1 ninepatch-0.2.0 numpy-1.26.1 paho-mqtt-1.6.1 pi-heif-0.13.1 pi3d-2.49 picframe-2023.7.26.post1
+````
+
+#### Install sdl branches of picframe and pi3d
+
+At the moment sdl support for picframe and pi3d is not released. After releasing this chapter can be removed completely. 
+
+Uninstall pi3d and picframe 
+
+````sh
+pip uninstall picframe
+pip uninstall pi3d
+pip install  pysdl2-dll
+````
+
+Get sources from pi3d and picframe and checkout their sdl2 branches
+
+````sh
+mkdir dev
+cd dev
+git clone https://github.com/tipam/pi3d
+cd pi3d
+git checkout sdl2
+cd ..
+git clone https://github.com/helgeerbe/picframe
+cd picframe
+git checkout sdl2
+cd
+````
 
 
 
