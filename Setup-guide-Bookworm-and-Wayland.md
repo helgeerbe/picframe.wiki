@@ -100,7 +100,7 @@ Successfully installed IPTCInfo3-2.1.4 Pillow-9.5.0 PyYAML-6.0.1 defusedxml-0.7.
 
 #### Install sdl branches of picframe and pi3d
 
-At the moment sdl support for picframe and pi3d is not released. After releasing this chapter can be removed completely. 
+At the moment sdl support for picframe and pi3d is not released. After releasing this sub-chapter can be removed completely. 
 
 Uninstall pi3d and picframe 
 
@@ -124,13 +124,60 @@ git checkout sdl2
 cd
 ````
 
-Reinstall pi3d, picframe, and sdl2
+Install sdl2 and reinstall pi3d, picframe
 ````sh
 pip install  pysdl2-dll
 pip install file:///home/pi/dev/pi3d
 pip install file:///home/pi/dev/picframe
 ````
 
+## Configure picframe
+
+````sh
+picframe -i /home/pi/ # accept defaults
+mkdir {Pictures,DeletedPictures}
+````
+
+Set config to use sdl2
+````sh
+nano ~/picframe_data/config/configuration.yaml
+# use_sdl2: True
+````
+
+Create autostart script for wayfire (compositor for wayland)
+
+````sh
+nano start_picframe.sh
+#copy content from below in editor
+chmod +x ./start_picframe.sh
+````
+
+Content of file is:
+
+````sh
+#!/bin/bash
+source /home/pi/venv_picframe/bin/activate # activate phyton virtual env
+export SDL_VIDEODRIVER=wayland # sdl has to use wayland
+picframe &  #start picframe
+````
+
+# Autostart picframe
+
+Programs that sould be autostarted by wayfire have to be configured in `~/.config/wayfire.ini`
+
+Add an autostart section
+
+````sh
+nano ~/.config/wayfire.ini
+#copy content from below at the end of the file
+````
+
+The autostart section of `wayfire.ini`
+
+````sh
+[autostart]
+picframe = bash $HOME/start_picframe.sh
+````
 
 
 
