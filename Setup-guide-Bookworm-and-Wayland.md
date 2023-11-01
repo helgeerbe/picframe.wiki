@@ -64,7 +64,7 @@ This should show config tool
 
 ![image](https://github.com/helgeerbe/picframe/assets/59169507/bedb6607-e756-41bf-806f-570aa90fa692)
 
-- 1 System Options -> S5 Boot -> B2 Sonsole Autologin as 'pi' user
+- 1 System Options -> S5 Boot -> B2 Console Autologin as 'pi' user
 - 2 Display Option -> D2 Screen Blanking -> Disable Screen Blanking
 - 5 Localisation Options -> L1 Locale -> de_DE.UTF-8 UTF-8 (or whatever what your country is)
 - 6 Advanced Options -> A1 Expand Filesystem and reboot
