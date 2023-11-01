@@ -222,9 +222,9 @@ You have the following options:
 
 - Enable service `systemctl --user enable picframe.service`
 - Disable service `systemctl --user disable picframe.servcie`
-- Start service `systemctl --user start picframe.service`
+- Start service `systemctl --user start picframe.service` (does not work over ssh)
 - Stop service `systemctl --user stop picframe.service`
-- Stop restart `systemctl --user restart picframe.service`
+- Stop restart `systemctl --user restart picframe.service (does not work over ssh)`
 - Check logfiles `journalctl --user-unit picframe.service`
 
 
