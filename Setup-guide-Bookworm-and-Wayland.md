@@ -203,6 +203,19 @@ Restart=always
 WantedBy=default.target
 ````
 
+Enable service and reboot
+
+````sh
+systemctl --user enable picframe.service
+sudo reboot
+````
+
+Enjoy the show !!!!
+
+
+***
+
+
 Controlling the service
 
 You have the following options:
