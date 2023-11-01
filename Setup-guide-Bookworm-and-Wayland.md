@@ -1,0 +1,13 @@
+# Imager and OS
+Download imager (to create sd card) and an image of the Raspberry Pi OS with desktop (64 bit).
+- [Imager](https://www.raspberrypi.com/software/)
+- [Raspberry OS](https://www.raspberrypi.com/software/operating-systems/)
+
+> [!NOTE]
+> At the time of writing, this was the actual image.<br>  
+> Raspberry Pi OS with desktop<br> 
+> Release date: October 10th 2023<br> 
+> System: 64-bit<br> 
+> Kernel version: 6.1<br>
+> Debian version: 12 (bookworm)<br> 
+> Size: 1,093MB<br> 
