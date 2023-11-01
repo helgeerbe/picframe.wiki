@@ -18,3 +18,24 @@ Download imager (to create sd card) and an image of the Raspberry Pi OS with des
 1. The raspberry device (in my case a Pi 3)
 2. Own image and then select the downloaded image
 3. Your sd card
+
+Click 'NEXT' and enter your settings (yellow frame).
+
+![image](https://github.com/helgeerbe/picframe/assets/59169507/66b87523-c585-42a1-8155-706726a3fab6)
+
+![image](https://github.com/helgeerbe/picframe/assets/59169507/3680dcae-84de-4ca8-8aae-90be077b5d2d)
+![image](https://github.com/helgeerbe/picframe/assets/59169507/9f6d0210-a39e-43b9-8847-236f544422e4)
+
+I will use those settings throughout this guide
+
+Click 'SAVE' and confirm your settings (yellow frame).
+
+![image](https://github.com/helgeerbe/picframe/assets/59169507/8e5271a8-4865-4c7d-933e-bf821d529a55)
+
+Confirm that you want to delete the actual data on your sd card (yellow frame)
+
+![image](https://github.com/helgeerbe/picframe/assets/59169507/8faf6871-a0e8-4a7f-aefd-dd04d9035fc6)
+
+
+
+
