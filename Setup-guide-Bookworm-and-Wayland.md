@@ -54,6 +54,26 @@ sudo apt-get full-upgrade
 sudo reboot 
 ````
 
+After reboot login via ssh to your raspberry and run `raspi-config` for some initial settings:
+````sh
+ssh pi@raspberrypi
+sudo raspi-config
+````
+
+This should show config tool
+
+![image](https://github.com/helgeerbe/picframe/assets/59169507/bedb6607-e756-41bf-806f-570aa90fa692)
+
+2 Display Option -> D2 Screen Blanking -> Disable Screen Blanking
+5 Localisation Options -> L1 Locale -> de_DE.UTF-8 UTF-8 (or whatever what your country is)
+6 Advanced Options -> A1 Expand Filesystem and reboot
+
+When you are done, click 'Finish' and confirm that you want to reboot.
+
+![image](https://github.com/helgeerbe/picframe/assets/59169507/cd5b57e1-a5da-4734-843c-435cfdd5586b)
+
+
+
 
 
 
