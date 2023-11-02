@@ -112,26 +112,11 @@ pip uninstall picframe
 pip uninstall pi3d
 ````
 
-Get sources from pi3d and picframe and checkout their sdl2 branches
-
-````sh
-mkdir dev
-cd dev
-git clone https://github.com/tipam/pi3d
-cd pi3d
-git checkout sdl2
-cd ..
-git clone https://github.com/helgeerbe/picframe
-cd picframe
-git checkout sdl2
-cd
-````
-
 Install sdl2 and reinstall pi3d, picframe
 ````sh
 pip install  PySDL2
-pip install file:///home/pi/dev/pi3d
-pip install file:///home/pi/dev/picframe
+pip install git+https://github.com/tipam/pi3d@sdl2
+pip install git+https://github.com/helgeerbe/picframe@sdl2
 ````
 
 ## Configure picframe
