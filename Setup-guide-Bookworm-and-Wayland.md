@@ -243,6 +243,18 @@ dtoverlay=disable-bt-pi5
 ````
 
 
+## Silent boot
+
+To minimize the output on screen while the raspi boot up
+
+`sudo nano /boot/cmdline.txt`
+
+Append to the line
+
+````txt
+quiet logo.nologo loglevel=3 vt.global_cursor_default=0
+````
+
 
 
 
