@@ -213,6 +213,34 @@ You have the following options:
 - Stop restart `systemctl --user restart picframe.service` (does not work over ssh)
 - Check logfiles `journalctl --user-unit picframe.service`
 
+# Additional tweaks
+
+## Disable bluetooth
+
+To disable bluetooth
+
+`sudo nano /boot/config.txt`
+
+Look for
+
+```ìni
+# Additional overlays and parameters are documented
+# /boot/firmware/overlays/README
+````
+
+and add below:
+
+For pi prior 5
+```ìni
+# Disable Bluetooth
+dtoverlay=disable-bt
+````
+
+For pi 5
+```ìni
+# Disable Bluetooth
+dtoverlay=disable-bt-pi5
+````
 
 
 
