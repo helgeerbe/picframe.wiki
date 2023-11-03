@@ -51,7 +51,7 @@ Login via ssh to your raspberry and do an OS update and install missing software
 ssh pi@raspberrypi
 sudo apt-get update 
 sudo apt-get full-upgrade
-sudo apt install python3-venv git libsdl2-dev wayfire 
+sudo apt install python3-venv git libsdl2-dev wayfire wlr-randr
 sudo reboot 
 ````
 
@@ -139,9 +139,11 @@ Content of file is:
 
 ````sh
 #!/bin/bash
-source /home/pi/venv_picframe/bin/activate # activate phyton virtual env
+wlr-randr --output HDMI-A-1 --off
 export SDL_VIDEODRIVER=wayland # sdl has to use wayland
+source /home/pi/venv_picframe/bin/activate # activate phyton virtual env
 picframe &  #start picframe
+wlr-randr --output HDMI-A-1 --on
 ````
 
 # Autostart picframe
