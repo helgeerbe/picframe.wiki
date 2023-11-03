@@ -1,16 +1,16 @@
 # Download Imager and OS
-Download imager (to create sd card) and an image of the Raspberry Pi OS with desktop (64 bit).
+Download imager (to create sd card) and an image of the Raspberry Pi OS lite (64 bit).
 - [Imager](https://www.raspberrypi.com/software/)
 - [Raspberry OS](https://www.raspberrypi.com/software/operating-systems/)
 
 > [!NOTE]
 > At the time of writing, this was the actual image.<br>  
-> Raspberry Pi OS with desktop<br> 
-> Release date: October 10th 2023<br> 
-> System: 64-bit<br> 
+> Raspberry Pi OS Lite<br>
+> Release date: October 10th 2023<br>
+> System: 64-bit<br>
 > Kernel version: 6.1<br>
-> Debian version: 12 (bookworm)<br> 
-> Size: 1,093MB<br> 
+> Debian version: 12 (bookworm)<br>
+> Size: 435MB<br>
 
 # Preparing sd card
 
@@ -46,11 +46,12 @@ Remove sd card and put it into your raspberry. Power on the device.
 
 Raspberry should boot to desktop.
 
-Login via ssh to your raspberry and do an OS update:
+Login via ssh to your raspberry and do an OS update and install missing software packages:
 ````sh
 ssh pi@raspberrypi
 sudo apt-get update 
-sudo apt-get full-upgrade 
+sudo apt-get full-upgrade
+sudo apt install python3-venv git libsdl2-dev wayfire 
 sudo reboot 
 ````
 
@@ -65,7 +66,6 @@ This should show config tool
 ![image](https://github.com/helgeerbe/picframe/assets/59169507/bedb6607-e756-41bf-806f-570aa90fa692)
 
 - 1 System Options -> S5 Boot -> B2 Console Autologin as 'pi' user
-- 2 Display Option -> D2 Screen Blanking -> Disable Screen Blanking
 - 5 Localisation Options -> L1 Locale -> de_DE.UTF-8 UTF-8 (or whatever what your country is)
 - 6 Advanced Options -> A1 Expand Filesystem and reboot
 
@@ -105,17 +105,12 @@ Successfully installed IPTCInfo3-2.1.4 Pillow-9.5.0 PyYAML-6.0.1 defusedxml-0.7.
 
 At the moment sdl support for picframe and pi3d is not released. After releasing this sub-chapter can be removed completely. 
 
-Uninstall pi3d and picframe 
+Uninstall pi3d and picframe and reinstall sdl2 branches
 
 ````sh
 pip uninstall picframe
 pip uninstall pi3d
-````
-
-Install sdl2 and reinstall pi3d, picframe
-````sh
-pip install  PySDL2
-pip install git+https://github.com/tipam/pi3d@sdl2
+pip install git+https://github.com/tipam/pi3d
 pip install git+https://github.com/helgeerbe/picframe@sdl2
 ````
 
@@ -154,16 +149,20 @@ picframe &  #start picframe
 Programs that sould be autostarted by wayfire have to be configured in `~/.config/wayfire.ini`
 At the moment I don't know why this isn't working, if you boot to desktop with user 'pi' logged in. Therefore we boot to console with user 'pi' logged in and use a systemd service to start 'wayfire'. 
 
-Add an autostart section
+Create `wayfire.ini`
 
 ````sh
 nano ~/.config/wayfire.ini
-#copy content from below at the end of the file
+#copy content from below
 ````
 
-The autostart section of `wayfire.ini`
+Content of `wayfire.ini`
 
-````sh
+````ini
+[core]
+plugins = autostart
+xwayland = false
+
 [autostart]
 picframe = /home/pi/start_picframe.sh
 ````
