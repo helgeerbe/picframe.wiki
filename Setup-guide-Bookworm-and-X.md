@@ -118,7 +118,8 @@ mkdir {Pictures,DeletedPictures}
 Set config to use glx
 ````sh
 nano ~/picframe_data/config/configuration.yaml
-# use_glx: True
+display_power: 1 
+use_glx: True
 ````
 
 Create autostart script for wayfire (compositor for wayland)
