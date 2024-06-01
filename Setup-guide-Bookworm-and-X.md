@@ -51,7 +51,7 @@ Login via ssh to your raspberry and do an OS update and install missing software
 ssh pi@raspberrypi
 sudo apt-get update 
 sudo apt-get full-upgrade
-sudo apt-get install --no-install-recommends   xserver-xorg   xserver-xorg-legacy   xinit   python3-pip   libopenjp2-7   libgles-dev   libatlas3-base   libxrender-dev python3-venv
+sudo apt-get install --no-install-recommends   xserver-xorg   xserver-xorg-legacy   x11-xserver-utils xinit   python3-pip   libopenjp2-7   libgles-dev   libatlas3-base   libxrender-dev python3-venv
 sudo reboot 
 ````
 After reboot login via ssh to your raspberry and configure Xorg
@@ -72,7 +72,7 @@ This should show config tool
 ![image](https://github.com/helgeerbe/picframe/assets/59169507/bedb6607-e756-41bf-806f-570aa90fa692)
 
 - 1 System Options -> S5 Boot -> B2 Console Autologin as 'pi' user
-- 2 Display Options -> D2 Screen Blanking -> Disable screen blanking
+- 2 Display Options -> D2 Screen Blanking -> Enable screen blanking
 - 5 Localisation Options -> L1 Locale -> de_DE.UTF-8 UTF-8 (or whatever what your country is)
 - 6 Advanced Options -> A1 Expand Filesystem and reboot
 
@@ -133,35 +133,13 @@ Content of file is:
 
 ````sh
 #!/bin/bash
-wlr-randr --output HDMI-A-1 --off
-export SDL_VIDEODRIVER=wayland # sdl has to use wayland
-source /home/pi/venv_picframe/bin/activate # activate phyton virtual env
-picframe &  #start picframe
-wlr-randr --output HDMI-A-1 --on
+xset -display :0 dpms 0 0 0 &
+xset -display :0 s off &
+source /home/pi/venv_picframe/bin/activate  # activate phyton virtual env
+picframe   #start picframe
 ````
 
 # Autostart picframe
-
-Programs that sould be autostarted by wayfire have to be configured in `~/.config/wayfire.ini`
-At the moment I don't know why this isn't working, if you boot to desktop with user 'pi' logged in. Therefore we boot to console with user 'pi' logged in and use a systemd service to start 'wayfire'. 
-
-Create `wayfire.ini`
-
-````sh
-nano ~/.config/wayfire.ini
-#copy content from below
-````
-
-Content of `wayfire.ini`
-
-````ini
-[core]
-plugins = autostart
-xwayland = false
-
-[autostart]
-picframe = /home/pi/start_picframe.sh
-````
 
 Create user systemd service to start picframe on boot
 
@@ -176,7 +154,7 @@ nano ~/.config/systemd/user/picframe.service
 Description=PictureFrame on Pi3
 
 [Service]
-ExecStart=/usr/bin/wayfire
+ExecStart=xinit /home/pi/start_picframe.sh
 Restart=always
 
 [Install]
