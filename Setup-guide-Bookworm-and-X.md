@@ -122,7 +122,7 @@ display_power: 1
 use_glx: True
 ````
 
-Create autostart script for wayfire (compositor for wayland)
+Create autostart script for X
 
 ````sh
 nano start_picframe.sh
