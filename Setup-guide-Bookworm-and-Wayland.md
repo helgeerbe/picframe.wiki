@@ -51,11 +51,10 @@ Login via ssh to your raspberry and do an OS update and install missing software
 ssh pi@raspberrypi
 sudo apt-get update 
 sudo apt-get full-upgrade
-sudo apt install python3-venv git libsdl2-dev wayfire wlr-randr
-sudo reboot 
+sudo apt install python3-venv git libsdl2-dev xwayland labwc wlr-randr
 ````
 
-After reboot login via ssh to your raspberry and run `raspi-config` for some initial settings:
+Login via ssh to your raspberry and run `raspi-config` for some initial settings:
 ````sh
 ssh pi@raspberrypi
 sudo raspi-config
@@ -101,19 +100,6 @@ Installing collected packages: paho-mqtt, IPTCInfo3, PyYAML, Pillow, numpy, defu
 Successfully installed IPTCInfo3-2.1.4 Pillow-9.5.0 PyYAML-6.0.1 defusedxml-0.7.1 ninepatch-0.2.0 numpy-1.26.1 paho-mqtt-1.6.1 pi-heif-0.13.1 pi3d-2.49 picframe-2023.7.26.post1
 ````
 
-#### Install sdl branches of picframe and pi3d
-
-At the moment sdl support for picframe and pi3d is not released. After releasing this sub-chapter can be removed completely. 
-
-Uninstall pi3d and picframe and reinstall sdl2 branches
-
-````sh
-pip uninstall picframe
-pip uninstall pi3d
-pip install git+https://github.com/tipam/pi3d
-pip install git+https://github.com/helgeerbe/picframe@sdl2
-````
-
 ## Configure picframe
 
 ````sh
@@ -127,7 +113,7 @@ nano ~/picframe_data/config/configuration.yaml
 # use_sdl2: True
 ````
 
-Create autostart script for wayfire (compositor for wayland)
+Create autostart script for labwc (compositor for wayland)
 
 ````sh
 nano start_picframe.sh
@@ -139,34 +125,43 @@ Content of file is:
 
 ````sh
 #!/bin/bash
-wlr-randr --output HDMI-A-1 --off
-export SDL_VIDEODRIVER=wayland # sdl has to use wayland
 source /home/pi/venv_picframe/bin/activate # activate phyton virtual env
-picframe &  #start picframe
-wlr-randr --output HDMI-A-1 --on
+picframe &  #start pic frame
 ````
 
 # Autostart picframe
 
-Programs that sould be autostarted by wayfire have to be configured in `~/.config/wayfire.ini`
-At the moment I don't know why this isn't working, if you boot to desktop with user 'pi' logged in. Therefore we boot to console with user 'pi' logged in and use a systemd service to start 'wayfire'. 
+Programs that sould be autostarted by labwc have to be configured in `~/.config/labwc/autostart`
+Boot to console with user 'pi' logged in and use a systemd service to start 'labwc'. 
 
-Create `wayfire.ini`
+Create `autostart` config file:
 
 ````sh
-nano ~/.config/wayfire.ini
+mkdir -p ~/.config/labwc
+nano ~/.config/labwc/autostart
 #copy content from below
 ````
 
-Content of `wayfire.ini`
+Content of `autostart`
 
 ````ini
-[core]
-plugins = autostart
-xwayland = false
+/home/pi/start_picframe.sh
+````
 
-[autostart]
-picframe = /home/pi/start_picframe.sh
+Create `rc.xml` config file:
+
+````sh
+nano ~/.config/labwc/rc.xml
+#copy content from below
+````
+
+Content of `rc.xml`
+Without this, after screen blanking picframes appears with window decorations (like titelbar, ...)
+
+````xml
+<windowRules>
+    <windowRule identifier="*" serverDecoration="no" />
+</windowRules>
 ````
 
 Create user systemd service to start picframe on boot
@@ -179,10 +174,10 @@ nano ~/.config/systemd/user/picframe.service
 
 ```ÌNI
 [Unit]
-Description=PictureFrame on Pi3
+Description=PictureFrame on Pi
 
 [Service]
-ExecStart=/usr/bin/wayfire
+ExecStart=/usr/bin/labwc
 Restart=always
 
 [Install]
