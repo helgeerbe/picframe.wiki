@@ -107,12 +107,6 @@ picframe -i /home/pi/ # accept defaults
 mkdir {Pictures,DeletedPictures}
 ````
 
-Set config to use sdl2
-````sh
-nano ~/picframe_data/config/configuration.yaml
-# use_sdl2: True
-````
-
 Create autostart script for labwc (compositor for wayland)
 
 ````sh
