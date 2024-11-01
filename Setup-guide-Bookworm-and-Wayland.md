@@ -120,7 +120,7 @@ Content of file is:
 ````sh
 #!/bin/bash
 source /home/pi/venv_picframe/bin/activate # activate phyton virtual env
-picframe &  #start pic frame
+picframe   #start pic frame
 ````
 
 # Autostart picframe
